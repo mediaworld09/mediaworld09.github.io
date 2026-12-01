@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"
-#EXTINF:-1,🛠Ревизия №-1 🚦28.11.2026|07-00|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🛠Ревизия №-1 🚦30.11.2026|14-20|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 #EXTINF:-1 group-title="Каналы с VPN", Discovery Channel HD
@@ -2613,666 +2613,6 @@ http://185.76.10.53:8080/srv5/tv3_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m
 http://185.76.10.53:8080/srv5/vip_serial_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 
 
-#EXTINF:-1 tvg-rec="0" catchup-days="0" group-title="Досуг ТВ-Украина" tvg-id="62846" tvg-logo="http://epg.propg.net/img/channel_icons/62846.png" ,1+1 Марафон HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/62846/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="Досуг ТВ-Украина" tvg-id="53229" tvg-logo="http://epg.propg.net/img/channel_icons/53229.png" ,1+1 Україна HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/53229/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="Досуг ТВ-Украина" tvg-id="39117" tvg-logo="http://epg.propg.net/img/channel_icons/39117.png" ,TV 2 HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/39117/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="Досуг ТВ-Украина" tvg-id="53372" tvg-logo="http://epg.propg.net/img/channel_icons/53372.png" ,Iнтер HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/53372/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="Досуг ТВ-Украина" tvg-id="54742" tvg-logo="http://epg.propg.net/img/channel_icons/54742.png" ,Iнтер+ HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/54742/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="Досуг ТВ-Украина" tvg-id="32938" tvg-logo="http://epg.propg.net/img/channel_icons/32938.png" ,НТН HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/32938/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="Досуг ТВ-Украина" tvg-id="61548" tvg-logo="http://epg.propg.net/img/channel_icons/61548.png" ,ТБ HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/61548/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="Досуг ТВ-Украина" tvg-id="43869" tvg-logo="http://epg.propg.net/img/channel_icons/43869.png" ,Канал HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/43869/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="Досуг ТВ-Украина" tvg-id="29764" tvg-logo="http://epg.propg.net/img/channel_icons/29764.png" ,ТЕТ HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/29764/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="Досуг ТВ-Украина" tvg-id="18025" tvg-logo="http://epg.propg.net/img/channel_icons/18025.png" ,5 канал HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/18025/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="Досуг ТВ-Украина" tvg-id="27654" tvg-logo="http://epg.propg.net/img/channel_icons/27654.png" ,2+2 HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/27654/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="Досуг ТВ-Украина" tvg-id="28449" tvg-logo="http://epg.propg.net/img/channel_icons/28449.png" ,Оце HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/28449/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="1" catchup-days="1" group-title="Досуг ТВ-Украина" tvg-id="42848" tvg-logo="http://epg.propg.net/img/channel_icons/42848.png" ,Zoom HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/42848/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="0" catchup-days="0" group-title="Досуг ТВ-Украина" tvg-id="18013" tvg-logo="http://epg.propg.net/img/channel_icons/18013.png" ,Еспресо HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/18013/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="Досуг ТВ-Украина" tvg-id="32881" tvg-logo="http://epg.propg.net/img/channel_icons/32881.png" ,Мега HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/32881/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="0" catchup-days="0" group-title="Досуг ТВ-Украина" tvg-id="72005" tvg-logo="http://epg.propg.net/img/channel_icons/72005.png" ,Ми - Україна
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/72005/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="0" catchup-days="0" group-title="Досуг ТВ-Украина" tvg-id="73674" tvg-logo="http://epg.propg.net/img/channel_icons/73674.png" ,Ми-Україна+
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/73674/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="1" catchup-days="1" group-title="Досуг ТВ-Украина" tvg-id="119" tvg-logo="http://epg.propg.net/img/channel_icons/119.png" ,24 Канал HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/119/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="1" catchup-days="1" group-title="Досуг ТВ-Украина" tvg-id="18015" tvg-logo="http://epg.propg.net/img/channel_icons/18015.png" ,Прямий HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/18015/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="1" catchup-days="1" group-title="Досуг ТВ-Украина" tvg-id="46296" tvg-logo="http://epg.propg.net/img/channel_icons/46296.png" ,Перший
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/46296/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="0" catchup-days="0" group-title="Досуг ТВ-Украина" tvg-id="38856" tvg-logo="http://epg.propg.net/img/channel_icons/38856.png" ,Третий Цифровой / Рада
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/38856/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="0" catchup-days="0" group-title="Досуг ТВ-Украина" tvg-id="35873" tvg-logo="http://epg.propg.net/img/channel_icons/35873.png" ,FREEДОМ UATV
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/35873/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="0" catchup-days="0" group-title="Досуг ТВ-Украина" tvg-id="48992" tvg-logo="http://epg.propg.net/img/channel_icons/48992.png" ,К1 HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/48992/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="0" catchup-days="0" group-title="Досуг ТВ-Украина" tvg-id="29337" tvg-logo="http://epg.propg.net/img/channel_icons/29337.png" ,К2 HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/29337/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="Досуг ТВ-Украина" tvg-id="61885" tvg-logo="http://epg.propg.net/img/channel_icons/61885.png" ,Enter-фільм HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/61885/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="0" catchup-days="0" group-title="Досуг ТВ-Украина" tvg-id="54782" tvg-logo="http://epg.propg.net/img/channel_icons/54782.png" ,Униан ТВ
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/54782/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="3" catchup-days="3" group-title="Досуг ТВ-Украина" tvg-id="61055" tvg-logo="http://epg.propg.net/img/channel_icons/61055.png" ,Квартал ТВ
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/61055/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="0" catchup-days="0" group-title="Досуг ТВ-Украина" tvg-id="73615" tvg-logo="http://epg.propg.net/img/channel_icons/73615.png" ,Super+
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/73615/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="0" catchup-days="0" group-title="Досуг ТВ-Украина" tvg-id="54882" tvg-logo="http://epg.propg.net/img/channel_icons/54882.png" ,Бігуді
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/54882/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="0" catchup-days="0" group-title="Досуг ТВ-Украина" tvg-id="48832" tvg-logo="http://epg.propg.net/img/channel_icons/48832.png" ,Сонце
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/48832/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="0" catchup-days="0" group-title="Досуг ТВ-Украина" tvg-id="38016" tvg-logo="http://epg.propg.net/img/channel_icons/38016.png" ,Суспільне Культура
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/38016/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="0" catchup-days="0" group-title="Досуг ТВ-Украина" tvg-id="33761" tvg-logo="http://epg.propg.net/img/channel_icons/33761.png" ,Суспільне Київ
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/33761/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="0" catchup-days="0" group-title="Досуг ТВ-Украина" tvg-id="54629" tvg-logo="http://epg.propg.net/img/channel_icons/54629.png" ,Суспiльне Одеса
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/54629/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="0" catchup-days="0" group-title="Досуг ТВ-Украина" tvg-id="39426" tvg-logo="http://epg.propg.net/img/channel_icons/39426.png" ,1
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/39426/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="0" catchup-days="0" group-title="Досуг ТВ-Украина" tvg-id="49446" tvg-logo="http://epg.propg.net/img/channel_icons/49446.png" ,2
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/49446/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="0" catchup-days="0" group-title="Досуг ТВ-Украина" tvg-id="18004" tvg-logo="http://epg.propg.net/img/channel_icons/18004.png" ,Терра
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/18004/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="0" catchup-days="0" group-title="Досуг ТВ-Украина" tvg-id="18005" tvg-logo="http://epg.propg.net/img/channel_icons/18005.png" ,Наука
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/18005/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="0" catchup-days="0" group-title="Досуг ТВ-Украина" tvg-id="18006" tvg-logo="http://epg.propg.net/img/channel_icons/18006.png" ,Фауна
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/18006/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="0" catchup-days="0" group-title="Досуг ТВ-Украина" tvg-id="18001" tvg-logo="http://epg.propg.net/img/channel_icons/18001.png" ,Трофей
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/18001/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="0" catchup-days="0" group-title="Досуг ТВ-Украина" tvg-id="18002" tvg-logo="http://epg.propg.net/img/channel_icons/18002.png" ,Дача
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/18002/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="0" catchup-days="0" group-title="Досуг ТВ-Украина" tvg-id="54621" tvg-logo="http://epg.propg.net/img/channel_icons/54621.png" ,Пиксель HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/54621/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="0" catchup-days="0" group-title="Досуг ТВ-Украина" tvg-id="38725" tvg-logo="http://epg.propg.net/img/channel_icons/38725.png" ,ПлюсПлюс HD
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/38725/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="0" catchup-days="0" group-title="Досуг ТВ-Украина" tvg-id="28461" tvg-logo="http://epg.propg.net/img/channel_icons/28461.png" ,Твоє кіно. Action
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/28461/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="0" catchup-days="0" group-title="Досуг ТВ-Украина" tvg-id="37299" tvg-logo="http://epg.propg.net/img/channel_icons/37299.png" ,Твоє кіно. Relax
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/37299/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="0" catchup-days="0" group-title="Досуг ТВ-Украина" tvg-id="23937" tvg-logo="http://epg.propg.net/img/channel_icons/23937.png" ,Твоє кіно. Хіт
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/23937/hlsx/pl.m3u8
-#EXTINF:-1 tvg-rec="0" catchup-days="0" group-title="Досуг ТВ-Украина" tvg-id="38202" tvg-logo="http://epg.propg.net/img/channel_icons/38202.png" ,Твій серіал
-http://rr2.tvdosug.net/~201af66d572197816b137775813348e2276/38202/hlsx/pl.m3u8
-
-
-#EXTINF:-1 tvg-id="viju TV1000 HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Viju%20TV1000%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8048/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", viju TV1000 HD
-https://live.uspeh.my/8048/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="viju TV1000 action HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Viju%20TV1000%20Action%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8049/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", viju TV1000 action HD
-https://live.uspeh.my/8049/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="viju TV1000 русское HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Viju%20TV1000%20%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8050/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", viju TV1000 русское HD
-https://live.uspeh.my/8050/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="viju TV1000 новелла HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Viju%20TV1000%20%D0%BD%D0%BE%D0%B2%D0%B5%D0%BB%D0%BB%D0%B0.png" catchup-days="0", viju TV1000 новелла HD
-https://live.uspeh.my/8973/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="viju+ Premiere HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Viju+%20Premiere%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8119/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", viju+ Premiere HD
-https://live.uspeh.my/8119/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="viju+ Megahit HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Viju+%20Megahit%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8109/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", viju+ Megahit HD
-https://live.uspeh.my/8109/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="viju+ Comedy HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Viju+%20Comedy%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8108/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", viju+ Comedy HD
-https://live.uspeh.my/8108/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="viju+ Serial HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Viju+%20Serial%20HD%20orig.png" catchup-days="0", viju+ Serial HD
-https://live.uspeh.my/9222/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="ПОБЕДА" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D0%B0%20HD.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8391/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="14", ПОБЕДА
-https://live.uspeh.my/8391/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Мосфильм. Золотая коллекция" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9C%D0%BE%D1%81%D1%84%D0%B8%D0%BB%D1%8C%D0%BC.%20%D0%97%D0%BE%D0%BB%D0%BE%D1%82%D0%B0%D1%8F%20%D0%BA%D0%BE%D0%BB%D0%BB%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8707/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Мосфильм. Золотая коллекция
-https://live.uspeh.my/8707/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Советская киноклассика HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/sov.png" catchup-days="0", Советская киноклассика HD
-https://live.uspeh.my/9461/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Наше HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%B0%D1%88%D0%B5%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8059/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Наше HD
-https://live.uspeh.my/8059/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="НАШЕ НОВОЕ КИНО" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%B0%D1%88%D0%B5%20%D0%9D%D0%BE%D0%B2%D0%BE%D0%B5%20%D0%9A%D0%B8%D0%BD%D0%BE%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8044/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", НАШЕ НОВОЕ КИНО
-https://live.uspeh.my/8044/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Наше Мужское HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%B0%D1%88%D0%B5%20%D0%9C%D1%83%D0%B6%D1%81%D0%BA%D0%BE%D0%B5%20HD%20orig.png" catchup-days="0", Наше Мужское HD
-https://live.uspeh.my/8740/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Русский роман" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%BE%D0%BC%D0%B0%D0%BD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8010/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Русский роман
-https://live.uspeh.my/8010/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Русский Экстрим" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Russian%20Extreme%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8026/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Русский Экстрим
-https://live.uspeh.my/8026/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Русский Иллюзион" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%D0%98%D0%BB%D0%BB%D1%8E%D0%B7%D0%B8%D0%BE%D0%BD%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8132/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Русский Иллюзион
-https://live.uspeh.my/8132/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Русский детектив" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8161/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Русский детектив
-https://live.uspeh.my/8161/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Русский бестселлер" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B1%D0%B5%D1%81%D1%82%D1%81%D0%B5%D0%BB%D0%BB%D0%B5%D1%80%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8162/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Русский бестселлер
-https://live.uspeh.my/8162/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Красная Линия" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F%20%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8390/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Красная Линия
-https://live.uspeh.my/8390/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="КИНОХИТ" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D1%85%D0%B8%D1%82%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8039/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", КИНОХИТ
-https://live.uspeh.my/8039/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="КИНОМИКС" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D0%BC%D0%B8%D0%BA%D1%81%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8040/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", КИНОМИКС
-https://live.uspeh.my/8040/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="КИНОСВИДАНИЕ" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D1%81%D0%B2%D0%B8%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8041/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", КИНОСВИДАНИЕ
-https://live.uspeh.my/8041/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="КИНОКОМЕДИЯ" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D0%BA%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%8F%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8042/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", КИНОКОМЕДИЯ
-https://live.uspeh.my/8042/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="КИНОСЕРИЯ" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D1%81%D0%B5%D1%80%D0%B8%D1%8F%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8043/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", КИНОСЕРИЯ
-https://live.uspeh.my/8043/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="КИНОСЕМЬЯ" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D1%81%D0%B5%D0%BC%D1%8C%D1%8F%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8047/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", КИНОСЕМЬЯ
-https://live.uspeh.my/8047/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="КИНОПРЕМЬЕРА" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D0%BF%D1%80%D0%B5%D0%BC%D1%8C%D0%B5%D1%80%D0%B0%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8199/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", КИНОПРЕМЬЕРА
-https://live.uspeh.my/8199/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="КИНОУЖАС" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D1%83%D0%B6%D0%B0%D1%81%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8357/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", КИНОУЖАС
-https://live.uspeh.my/8357/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="ИНДИЙСКОЕ КИНО" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%98%D0%BD%D0%B4%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B5%20%D0%9A%D0%B8%D0%BD%D0%BE%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8038/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", ИНДИЙСКОЕ КИНО
-https://live.uspeh.my/8038/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="МУЖСКОЕ КИНО" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9C%D1%83%D0%B6%D1%81%D0%BA%D0%BE%D0%B5%20%D0%9A%D0%B8%D0%BD%D0%BE%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8070/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", МУЖСКОЕ КИНО
-https://live.uspeh.my/8070/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="РОДНОЕ КИНО" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5%20%D0%9A%D0%B8%D0%BD%D0%BE%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8096/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", РОДНОЕ КИНО
-https://live.uspeh.my/8096/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Дом Кино" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%BE%D0%BC%20%D0%9A%D0%B8%D0%BD%D0%BE%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8136/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Дом Кино
-https://live.uspeh.my/8136/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Дом Кино Премиум HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%BE%D0%BC%20%D0%9A%D0%B8%D0%BD%D0%BE%20%D0%9F%D1%80%D0%B5%D0%BC%D0%B8%D1%83%D0%BC%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8313/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Дом Кино Премиум HD
-https://live.uspeh.my/8313/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Кинопоказ" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8139/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Кинопоказ
-https://live.uspeh.my/8139/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Наш Кинопоказ HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%B0%D1%88%20%D0%9A%D0%B8%D0%BD%D0%BE%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%20HD%20orig.png" catchup-days="0", Наш Кинопоказ HD
-https://live.uspeh.my/9489/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Классика Кино" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/kino1.png" catchup-days="0", Классика Кино
-https://live.uspeh.my/9487/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="НСТ" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%A1%D0%A2%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8165/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", НСТ
-https://live.uspeh.my/8165/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Кино ТВ" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%20%D0%A2%D0%92%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8207/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Кино ТВ
-https://live.uspeh.my/8207/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Еврокино" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%95%D0%B2%D1%80%D0%BE%D0%BA%D0%B8%D0%BD%D0%BE%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8034/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Еврокино
-https://live.uspeh.my/8034/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Иллюзион+" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%98%D0%BB%D0%BB%D1%8E%D0%B7%D0%B8%D0%BE%D0%BD+%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8134/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Иллюзион+
-https://live.uspeh.my/8134/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id=".sci-fi" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/.sci-fi%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8115/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", .sci-fi
-https://live.uspeh.my/8115/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id=".black" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/.black%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8663/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", .black
-https://live.uspeh.my/8663/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id=".red" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/.red%20HD%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8653/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="14", .red
-https://live.uspeh.my/8653/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id=".red HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/.red%20HD%20orig.png" catchup-days="0", .red HD
-https://live.uspeh.my/8929/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="FX" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/FOX%20HD%20PL.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8051/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", FX
-https://live.uspeh.my/8051/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="FX HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Fox%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8168/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", FX HD
-https://live.uspeh.my/8168/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="FX Life" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Fox%20Life%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8052/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", FX Life
-https://live.uspeh.my/8052/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Любимое HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%B0%D1%88%D0%B5%20%D0%BB%D1%8E%D0%B1%D0%B8%D0%BC%D0%BE%D0%B5%20HD%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8310/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="14", Любимое HD
-https://live.uspeh.my/8310/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Любимое кино HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9B%D1%8E%D0%B1%D0%B8%D0%BC%D0%BE%D0%B5%20%D0%9A%D0%B8%D0%BD%D0%BE%20orig.png" catchup-days="0", Любимое кино HD
-https://live.uspeh.my/8946/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Лавстори HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9B%D0%B0%D0%B2%D1%81%D1%82%D0%BE%D1%80%D0%B8.png" catchup-days="0", Лавстори HD
-https://live.uspeh.my/8970/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Про Любовь HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9F%D1%80%D0%BE%20%D0%9B%D1%8E%D0%B1%D0%BE%D0%B2%D1%8C%20HD%20orig.png" catchup-days="0", Про Любовь HD
-https://live.uspeh.my/8940/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Романтичное HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D1%87%D0%BD%D0%BE%D0%B5%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8948/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", Романтичное HD
-https://live.uspeh.my/8948/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Страшное HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D1%82%D1%80%D0%B0%D1%88%D0%BD%D0%BE%D0%B5%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8198/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Страшное HD
-https://live.uspeh.my/8198/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Премиальное HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9F%D1%80%D0%B5%D0%BC%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5%20FHD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8028/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Премиальное HD
-https://live.uspeh.my/8028/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Душевное HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%94%D1%83%D1%88%D0%B5%D0%B2%D0%BD%D0%BE%D0%B5%20%D0%BA%D0%B8%D0%BD%D0%BE%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8296/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Душевное HD
-https://live.uspeh.my/8296/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Шокирующее HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A8%D0%BE%D0%BA%D0%B8%D1%80%D1%83%D1%8E%D1%89%D0%B5%D0%B5%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8322/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Шокирующее HD
-https://live.uspeh.my/8322/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Остросюжетное HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9E%D1%81%D1%82%D1%80%D0%BE%D1%81%D1%8E%D0%B6%D0%B5%D1%82%D0%BD%D0%BE%D0%B5%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8184/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Остросюжетное HD
-https://live.uspeh.my/8184/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Комедийное HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D0%B9%D0%BD%D0%BE%D0%B5%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8323/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Комедийное HD
-https://live.uspeh.my/8323/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="САПФИР HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D0%B0%D0%BF%D1%84%D0%B8%D1%80%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8169/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", САПФИР HD
-https://live.uspeh.my/8169/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="START Air HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/START%20Air%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8398/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", START Air HD
-https://live.uspeh.my/8398/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="START World HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/START%20World%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8402/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", START World HD
-https://live.uspeh.my/8402/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Феникс+ Кино" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A4%D0%B5%D0%BD%D0%B8%D0%BA%D1%81%20%D0%BF%D0%BB%D1%8E%D1%81%20%D0%9A%D0%B8%D0%BD%D0%BE%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8412/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Феникс+ Кино
-https://live.uspeh.my/8412/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Индия" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%98%D0%BD%D0%B4%D0%B8%D1%8F%20HD.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8155/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="14", Индия
-https://live.uspeh.my/8155/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="AMEDIA 1" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Amedia%201%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8035/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", AMEDIA 1
-https://live.uspeh.my/8035/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="AMEDIA 1 HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Amedia%201%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8204/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", AMEDIA 1 HD
-https://live.uspeh.my/8204/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="AMEDIA 2 HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Amedia%202%20HD.png" catchup-days="0", AMEDIA 2 HD
-https://live.uspeh.my/8927/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="AMEDIA Premium HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Amedia%20Premium%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8215/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", AMEDIA Premium HD
-https://live.uspeh.my/8215/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="AMEDIA Hit HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Amedia%20Hit%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8159/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", AMEDIA Hit HD
-https://live.uspeh.my/8159/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Hollywood HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Hollywood%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8651/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Hollywood HD
-https://live.uspeh.my/8651/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Bollywood HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Bollywood%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8240/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Bollywood HD
-https://live.uspeh.my/8240/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="SHOT TV" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/SHOT%20TV.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8358/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="14", SHOT TV
-https://live.uspeh.my/8358/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Мир сериала HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9C%D0%B8%D1%80%20%D0%A1%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D0%B0.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8662/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="14", Мир сериала HD
-https://live.uspeh.my/8662/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="FAN HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/FAN%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8386/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", FAN HD
-https://live.uspeh.my/8386/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="FilmBox + ONE" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/FilmBox_ONE.png" catchup-days="0", FilmBox + ONE
-https://live.uspeh.my/8938/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="FilmBox + festival HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/FilmBox_festival_HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8661/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", FilmBox + festival HD
-https://live.uspeh.my/8661/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Star Cinema HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Star%20Cinema%20HD%20UA.png" catchup-days="0", Star Cinema HD
-https://live.uspeh.my/8935/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Star Family HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Star%20Family%20HD%20LV.png" catchup-days="0", Star Family HD
-https://live.uspeh.my/8936/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="TV XXI" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/TV%20XXI%20orig.png" catchup-days="0", TV XXI
-https://live.uspeh.my/8213/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Комедия" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F%20%D0%9A%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%8F%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8648/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="14", Комедия
-https://live.uspeh.my/8648/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Камеди HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B0%D0%BC%D0%B5%D0%B4%D0%B8%20HD%20orig.png" catchup-days="0", Камеди HD
-https://live.uspeh.my/8942/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="КИНЕКО" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%B5%D0%BA%D0%BE%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8370/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", КИНЕКО
-https://live.uspeh.my/8370/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="КИНЕКО HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%B5%D0%BA%D0%BE%20HD.png" catchup-days="0", КИНЕКО HD
-https://live.uspeh.my/8944/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="KIONХИТ HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/KION%20%D0%A5%D0%B8%D1%82%20HD.png" catchup-days="0", KIONХИТ HD
-https://live.uspeh.my/8966/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="KinoLiving" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/kinoliving.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8148/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", KinoLiving
-https://live.uspeh.my/8148/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="FlixSnip" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/FlixSnip%20HD.png" catchup-days="0", FlixSnip
-https://live.uspeh.my/8928/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Scream HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Scream.png" catchup-days="0", Scream HD
-https://live.uspeh.my/8932/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Дорама HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%BE%D1%80%D0%B0%D0%BC%D0%B0%20HD%20orig.png" catchup-days="0", Дорама HD
-https://live.uspeh.my/8937/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Блокбастер HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%91%D0%BB%D0%BE%D0%BA%D0%B1%D0%B0%D1%81%D1%82%D0%B5%D1%80%20HD%20orig.png" catchup-days="0", Блокбастер HD
-https://live.uspeh.my/8939/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Хит HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A5%D0%B8%D1%82%20HD.png" catchup-days="0", Хит HD
-https://live.uspeh.my/8941/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Sumiko HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Sumiko.png" catchup-days="0", Sumiko HD
-https://live.uspeh.my/8968/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Suspense HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Suspense.png" catchup-days="0", Suspense HD
-https://live.uspeh.my/8971/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Trash HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Trash%20HD.png" catchup-days="0", Trash HD
-https://live.uspeh.my/8945/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="VHS-ка HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/VHS.png" catchup-days="0", VHS-ка HD
-https://live.uspeh.my/8962/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Plan B HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Plan%20B%20HD.png" catchup-days="0", Plan B HD
-https://live.uspeh.my/8947/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="DetectiveJam" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/DetectiveJam%20HD.png" catchup-days="0", DetectiveJam
-https://live.uspeh.my/8963/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="КИНОКУЛЬТ HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Kinokult.png" catchup-days="0", КИНОКУЛЬТ HD
-https://live.uspeh.my/9469/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Cinema HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Cinema%20HD.png" catchup-days="0", Cinema HD
-https://live.uspeh.my/8949/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="CineMan HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/cineman.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8952/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", CineMan HD
-https://live.uspeh.my/8952/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="CineMan MiniSeries HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/cineman-miniseries.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8961/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", CineMan MiniSeries HD
-https://live.uspeh.my/8961/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="CineMan TOP HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/cineman-top.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8959/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", CineMan TOP HD
-https://live.uspeh.my/8959/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="CineMan Marvel HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/cineman-marvel.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8951/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", CineMan Marvel HD
-https://live.uspeh.my/8951/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="CineMan Ужасы HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/cineman-uzhasy.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8960/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", CineMan Ужасы HD
-https://live.uspeh.my/8960/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="CineMan Триллер HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/cineman-thriller.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8954/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", CineMan Триллер HD
-https://live.uspeh.my/8954/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="CineMan Катастрофы HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/CineMan%20%D0%9A%D0%B0%D1%82%D0%B0%D1%81%D1%82%D1%80%D0%BE%D1%84%D1%8B.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8957/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", CineMan Катастрофы HD
-https://live.uspeh.my/8957/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="CineMan Premium HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/cineman-premium.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8967/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", CineMan Premium HD
-https://live.uspeh.my/8967/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="CineMan Мелодрама HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/cineman-melodrama.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8955/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", CineMan Мелодрама HD
-https://live.uspeh.my/8955/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="CineMan Комедийные сериалы HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/cineman-komseri.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8958/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", CineMan Комедийные сериалы HD
-https://live.uspeh.my/8958/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="CineMan Ментовские войны HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/cineman-musw.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8802/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", CineMan Ментовские войны HD
-https://live.uspeh.my/8802/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="CineMan Криминальные Сериалы HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/cineman-gluhar.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8772/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", CineMan Криминальные Сериалы HD
-https://live.uspeh.my/8772/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="CineMan Расследование авиакатастроф HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/cineman-aircrash.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8826/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", CineMan Расследование авиакатастроф HD
-https://live.uspeh.my/8826/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="CineMan Дубляж СССР HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/CineManDUBCCCP.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/9498/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", CineMan Дубляж СССР HD
-https://live.uspeh.my/9498/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="CineMan СССР HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/CineMan%20%D0%A1%D0%A1%D0%A1%D0%A0%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/9121/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", CineMan СССР HD
-https://live.uspeh.my/9121/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="CineMan ПёС + ЛИХАЧ HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/cineman-pes.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8824/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", CineMan ПёС + ЛИХАЧ HD
-https://live.uspeh.my/8824/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="CineMan Лесник HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/cineman-lesnik.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8767/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", CineMan Лесник HD
-https://live.uspeh.my/8767/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="CineMan Фитнес HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/cineman-fitnes.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8771/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", CineMan Фитнес HD
-https://live.uspeh.my/8771/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="CineMan VHS HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/cineman-vhs.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8807/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", CineMan VHS HD
-https://live.uspeh.my/8807/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="CineMan Emergency Room HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/CineMan%20%D0%A1%D0%BA%D0%BE%D1%80%D0%B0%D1%8F%20%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D1%8C.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8821/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", CineMan Emergency Room HD
-https://live.uspeh.my/8821/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="CineMan Сваты HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/cineman-svaty.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8825/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", CineMan Сваты HD
-https://live.uspeh.my/8825/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM NewFilm 1 HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20NewFilm%201%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8741/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", MM NewFilm 1 HD
-https://live.uspeh.my/8741/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM NewFilm 2 HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20NewFilm%202%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8742/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", MM NewFilm 2 HD
-https://live.uspeh.my/8742/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM NewFilm 3 HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20NewFilm%203%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8743/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", MM NewFilm 3 HD
-https://live.uspeh.my/8743/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM NewFilm RU HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20NewFilm%20RU%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8706/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", MM NewFilm RU HD
-https://live.uspeh.my/8706/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Семейный 1 HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9%D0%BD%D1%8B%D0%B9%201%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8442/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", MM Семейный 1 HD
-https://live.uspeh.my/8442/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Боевик HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%91%D0%BE%D0%B5%D0%B2%D0%B8%D0%BA%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8745/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", MM Боевик HD
-https://live.uspeh.my/8745/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Ужасы HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%A3%D0%B6%D0%B0%D1%81%D1%8B%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8725/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", MM Ужасы HD
-https://live.uspeh.my/8725/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Love HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20Love%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8328/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", MM Love HD
-https://live.uspeh.my/8328/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Комедия HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%9A%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%8F%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8708/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", MM Комедия HD
-https://live.uspeh.my/8708/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Фантастика HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%A4%D0%B0%D0%BD%D1%82%D0%B0%D1%81%D1%82%D0%B8%D0%BA%D0%B0%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8631/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM Фантастика HD
-https://live.uspeh.my/8631/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Триллер HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%A2%D1%80%D0%B8%D0%BB%D0%BB%D0%B5%D1%80%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8778/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM Триллер HD
-https://live.uspeh.my/8778/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Ужастик HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%A3%D0%B6%D0%B0%D1%81%D1%82%D0%B8%D0%BA%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8325/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM Ужастик HD
-https://live.uspeh.my/8325/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Фобия HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%A4%D0%BE%D0%B1%D0%B8%D1%8F%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8994/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", MM Фобия HD
-https://live.uspeh.my/8994/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Драма HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%94%D1%80%D0%B0%D0%BC%D0%B0%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8634/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM Драма HD
-https://live.uspeh.my/8634/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Катастрофа HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%9A%D0%B0%D1%82%D0%B0%D1%81%D1%82%D1%80%D0%BE%D1%84%D0%B0%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8746/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", MM Катастрофа HD
-https://live.uspeh.my/8746/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Вестерн HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%92%D0%B5%D1%81%D1%82%D0%B5%D1%80%D0%BD%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8619/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM Вестерн HD
-https://live.uspeh.my/8619/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Грайндхаус HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%93%D1%80%D0%B0%D0%B9%D0%BD%D0%B4%D1%85%D0%B0%D1%83%D1%81%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8621/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM Грайндхаус HD
-https://live.uspeh.my/8621/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Криминал HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%9A%D1%80%D0%B8%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8624/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM Криминал HD
-https://live.uspeh.my/8624/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Супергерои HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%A1%D1%83%D0%BF%D0%B5%D1%80%D0%B3%D0%B5%D1%80%D0%BE%D0%B8%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8710/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", MM Супергерои HD
-https://live.uspeh.my/8710/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Синематограф HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%A1%D0%B8%D0%BD%D0%B5%D0%BC%D0%B0%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8627/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM Синематограф HD
-https://live.uspeh.my/8627/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Нуар HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%9D%D1%83%D0%B0%D1%80%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8733/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM Нуар HD
-https://live.uspeh.my/8733/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Затмение HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%97%D0%B0%D1%82%D0%BC%D0%B5%D0%BD%D0%B8%D0%B5%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8685/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM Затмение HD
-https://live.uspeh.my/8685/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Погружение HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%9F%D0%BE%D0%B3%D1%80%D1%83%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8799/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM Погружение HD
-https://live.uspeh.my/8799/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Киберпанк HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D0%BF%D0%B0%D0%BD%D0%BA%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8545/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", MM Киберпанк HD
-https://live.uspeh.my/8545/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Кинофестиваль HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%9A%D0%B8%D0%BD%D0%BE%D1%84%D0%B5%D1%81%D1%82%D0%B8%D0%B2%D0%B0%D0%BB%D1%8C%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8658/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM Кинофестиваль HD
-https://live.uspeh.my/8658/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Translation HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20Translation%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8633/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM Translation HD
-https://live.uspeh.my/8633/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Стивен Кинг HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%A1%D1%82%D0%B8%D0%B2%D0%B5%D0%BD%20%D0%9A%D0%B8%D0%BD%D0%B3%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8629/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM Стивен Кинг HD
-https://live.uspeh.my/8629/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM UFO HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20UFO%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8410/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", MM UFO HD
-https://live.uspeh.my/8410/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Скорость HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%A1%D0%BA%D0%BE%D1%80%D0%BE%D1%81%D1%82%D1%8C%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8916/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM Скорость HD
-https://live.uspeh.my/8916/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Спорт HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%A1%D0%BF%D0%BE%D1%80%D1%82%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8652/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", MM Спорт HD
-https://live.uspeh.my/8652/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Кунг-Фу HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%9A%D1%83%D0%BD%D0%B3-%D0%A4%D1%83%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8559/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", MM Кунг-Фу HD
-https://live.uspeh.my/8559/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Крутые 90-е HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%9A%D1%80%D1%83%D1%82%D1%8B%D0%B5%2090-%D0%B5%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8547/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", MM Крутые 90-е HD
-https://live.uspeh.my/8547/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM OldSchool HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20OldSchool%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8644/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM OldSchool HD
-https://live.uspeh.my/8644/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Celebrity HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20Celebrity%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8991/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", MM Celebrity HD
-https://live.uspeh.my/8991/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Ситком HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%A1%D0%B8%D1%82%D0%BA%D0%BE%D0%BC%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8628/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM Ситком HD
-https://live.uspeh.my/8628/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Ситком 2.0 HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%A1%D0%B8%D1%82%D0%BA%D0%BE%D0%BC%202.0%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8623/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM Ситком 2.0 HD
-https://live.uspeh.my/8623/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Агата Кристи HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%90%D0%B3%D0%B0%D1%82%D0%B0%20%D0%9A%D1%80%D0%B8%D1%81%D1%82%D0%B8%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8618/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM Агата Кристи HD
-https://live.uspeh.my/8618/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Воронины HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%92%D0%BE%D1%80%D0%BE%D0%BD%D0%B8%D0%BD%D1%8B%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8620/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM Воронины HD
-https://live.uspeh.my/8620/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Сваты HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%A1%D0%B2%D0%B0%D1%82%D1%8B%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8893/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", MM Сваты HD
-https://live.uspeh.my/8893/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Полицейский с Рублёвки HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%9F%D0%BE%D0%BB%D0%B8%D1%86%D0%B5%D0%B9%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%20%D0%A0%D1%83%D0%B1%D0%BB%D1%91%D0%B2%D0%BA%D0%B8%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8626/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM Полицейский с Рублёвки HD
-https://live.uspeh.my/8626/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM 007 HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20007%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8327/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM 007 HD
-https://live.uspeh.my/8327/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Classic HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20Classic%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8632/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM Classic HD
-https://live.uspeh.my/8632/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Ужасы Classic HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%A3%D0%B6%D0%B0%D1%81%D1%8B%20Classic%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8630/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM Ужасы Classic HD
-https://live.uspeh.my/8630/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Комедия Classic HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%9A%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%8F%20Classic%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8789/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM Комедия Classic HD
-https://live.uspeh.my/8789/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Боевик Classic HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%91%D0%BE%D0%B5%D0%B2%D0%B8%D0%BA%20Classic%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8411/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", MM Боевик Classic HD
-https://live.uspeh.my/8411/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM USSR Комедия HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20USSR%20%D0%9A%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%8F%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8744/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", MM USSR Комедия HD
-https://live.uspeh.my/8744/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM USSR Драма HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20USSR%20%D0%94%D1%80%D0%B0%D0%BC%D0%B0%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8894/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", MM USSR Драма HD
-https://live.uspeh.my/8894/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM USSR Детектив HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20USSR%20%D0%94%D0%B5%D1%82%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8656/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", MM USSR Детектив HD
-https://live.uspeh.my/8656/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM USSR Сказки HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20USSR%20%D0%A1%D0%BA%D0%B0%D0%B7%D0%BA%D0%B8%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8616/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM USSR Сказки HD
-https://live.uspeh.my/8616/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM USSR 1941-1945 HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20USSR%201941-1945%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8614/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM USSR 1941-1945 HD
-https://live.uspeh.my/8614/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM USSR Приключения HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20USSR%20%D0%9F%D1%80%D0%B8%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8615/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM USSR Приключения HD
-https://live.uspeh.my/8615/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Приключения HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%9F%D1%80%D0%B8%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8779/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM Приключения HD
-https://live.uspeh.my/8779/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MM Мифология HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%9C%D0%B8%D1%84%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8625/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MM Мифология HD
-https://live.uspeh.my/8625/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MS CRIME HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MS%20CRIME%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8637/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MS CRIME HD
-https://live.uspeh.my/8637/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MS PRISONS HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MS%20PRISONS%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8638/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MS PRISONS HD
-https://live.uspeh.my/8638/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="MS YOUNG BLOOD HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/MS%20Young%20Blood%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8642/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", MS YOUNG BLOOD HD
-https://live.uspeh.my/8642/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="GoldLine Короткие истории HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/GL_Brief.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8568/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", GoldLine Короткие истории HD
-https://live.uspeh.my/8568/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="GoldLine Улика HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/GL_Evidence.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8569/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", GoldLine Улика HD
-https://live.uspeh.my/8569/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="GoldLine Паранормальное HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/GL_Exist.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8489/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", GoldLine Паранормальное HD
-https://live.uspeh.my/8489/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="GoldLine Остров HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/GL_Island.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8534/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", GoldLine Остров HD
-https://live.uspeh.my/8534/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="GoldLine Голые и cмешные HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/GL_Naked_and_Funny.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8570/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", GoldLine Голые и cмешные HD
-https://live.uspeh.my/8570/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="GoldLine Психо HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/GL_Psycho.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8483/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", GoldLine Психо HD
-https://live.uspeh.my/8483/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="GoldLine Сериалы HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/GL_Series.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8533/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", GoldLine Сериалы HD
-https://live.uspeh.my/8533/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="GoldLine Выживание HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/GL_Survival.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8571/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", GoldLine Выживание HD
-https://live.uspeh.my/8571/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="GoldLine Детектив HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/GL_Detektiv.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8573/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", GoldLine Детектив HD
-https://live.uspeh.my/8573/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="GoldLine Невский HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/GL_Nevskiy.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8501/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", GoldLine Невский HD
-https://live.uspeh.my/8501/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="GoldLine VHS HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/gl_vhs.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/9492/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", GoldLine VHS HD
-https://live.uspeh.my/9492/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCUMEDIA HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCUMEDIA%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8886/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU MEDIA HD
-https://live.uspeh.my/8886/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Premiere HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20Premiere%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8475/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Premiere HD
-https://live.uspeh.my/8475/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Premiere HDR" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20Premiere%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8883/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Premiere HDR
-https://live.uspeh.my/8883/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Premiere 1 HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20%D0%9A%D0%B8%D0%BD%D0%BE%D0%B7%D0%B0%D0%BB%20Premiere%201%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8468/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Premiere 1 HD
-https://live.uspeh.my/8468/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Premiere 1 HDR" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20%D0%9A%D0%B8%D0%BD%D0%BE%D0%B7%D0%B0%D0%BB%20Premiere%201%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8870/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Premiere 1 HDR
-https://live.uspeh.my/8870/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Premiere 2 HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20%D0%9A%D0%B8%D0%BD%D0%BE%D0%B7%D0%B0%D0%BB%20Premiere%203%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8473/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Premiere 2 HD
-https://live.uspeh.my/8473/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Premiere 2 HDR" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20%D0%9A%D0%B8%D0%BD%D0%BE%D0%B7%D0%B0%D0%BB%20Premiere%202%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8872/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Premiere 2 HDR
-https://live.uspeh.my/8872/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Premiere 3 HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20Premiere%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8474/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Premiere 3 HD
-https://live.uspeh.my/8474/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Premiere 3 HDR" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20%D0%9A%D0%B8%D0%BD%D0%BE%D0%B7%D0%B0%D0%BB%20Premiere%203%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8873/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Premiere 3 HDR
-https://live.uspeh.my/8873/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Action HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20Action%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8481/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Action HD
-https://live.uspeh.my/8481/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Action HDR" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20Action%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8876/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Action HDR
-https://live.uspeh.my/8876/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Marvel HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20Marvel%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8476/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Marvel HD
-https://live.uspeh.my/8476/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Marvel HDR" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20Marvel%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8882/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Marvel HDR
-https://live.uspeh.my/8882/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Comedy HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20Comedy%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8477/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Comedy HD
-https://live.uspeh.my/8477/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Comedy HDR" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20Comedy%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8878/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Comedy HDR
-https://live.uspeh.my/8878/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Fantastic HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20Fantastic%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8478/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Fantastic HD
-https://live.uspeh.my/8478/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Fantastic HDR" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20Fantastic%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8879/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Fantastic HDR
-https://live.uspeh.my/8879/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU FilMystic HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20FilMystic%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8479/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU FilMystic HD
-https://live.uspeh.my/8479/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU FilMystic HDR" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20FilMystic%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8880/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU FilMystic HDR
-https://live.uspeh.my/8880/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Russian HDR" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20Cosmo%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8480/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Russian HDR
-https://live.uspeh.my/8480/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Cosmo HDR" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20Cosmo%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8975/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Cosmo HDR
-https://live.uspeh.my/8975/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Cinema+ HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20Cinema+%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8892/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Cinema+ HD
-https://live.uspeh.my/8892/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Cinema HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20Cinema%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8891/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Cinema HD
-https://live.uspeh.my/8891/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Kinorating HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20Kinorating%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8455/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Kinorating HD
-https://live.uspeh.my/8455/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Fantasy HDR" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/_ChatGPT_28_2026_09_27_55.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8875/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Fantasy HDR
-https://live.uspeh.my/8875/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Catastrophe HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20Catastrophe%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8877/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Catastrophe HD
-https://live.uspeh.my/8877/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Сваты HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20%D0%A1%D0%B2%D0%B0%D1%82%D1%8B%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8889/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Сваты HD
-https://live.uspeh.my/8889/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU History HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20History%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8881/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU History HD
-https://live.uspeh.my/8881/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Romantic HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20Romantic%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8884/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Romantic HD
-https://live.uspeh.my/8884/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Criminal HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20Criminal%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8890/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Criminal HD
-https://live.uspeh.my/8890/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Stars HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20Stars%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8885/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Stars HD
-https://live.uspeh.my/8885/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU TruMotion HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20TruMotion%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8977/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU TruMotion HD
-https://live.uspeh.my/8977/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Survival HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20Survival%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8912/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Survival HD
-https://live.uspeh.my/8912/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Reality HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20Reality%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8910/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Reality HD
-https://live.uspeh.my/8910/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU Russia 90s HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20Russia%2090s%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8980/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU Russia 90s HD
-https://live.uspeh.my/8980/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BCU VHS HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BCU%20VHS%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8908/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BCU VHS HD
-https://live.uspeh.my/8908/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BOX Franchise HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BOX%20Franchise%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8982/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BOX Franchise HD
-https://live.uspeh.my/8982/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BOX Hybrid HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BOX%20Hybrid%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8983/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BOX Hybrid HD
-https://live.uspeh.my/8983/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BOX Gangster HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BOX%20Gangster%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8985/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BOX Gangster HD
-https://live.uspeh.my/8985/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BOX Oscar HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BOX%20Oscar%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8986/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BOX Oscar HD
-https://live.uspeh.my/8986/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BOX Spy HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BOX%20Spy%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8354/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BOX Spy HD
-https://live.uspeh.my/8354/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BOX Anime HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BOX%20Anime%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8984/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BOX Anime HD
-https://live.uspeh.my/8984/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BOX Memory HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BOX%20Memory%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8987/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BOX Memory HD
-https://live.uspeh.my/8987/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BOX Serial HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BOX%20Serial%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8989/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BOX Serial HD
-https://live.uspeh.my/8989/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BOX Cyber HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BOX%20Cyber%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8419/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BOX Cyber HD
-https://live.uspeh.my/8419/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BOX Apocalypse HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BOX%20Apocalypse%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8441/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BOX Apocalypse HD
-https://live.uspeh.my/8441/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BOX Zombie HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BOX%20Zombie%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8418/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BOX Zombie HD
-https://live.uspeh.my/8418/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BOX Fantasy HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BOX%20Fantasy%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8430/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BOX Fantasy HD
-https://live.uspeh.my/8430/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BOX Mayday HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BOX%20Mayday%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8434/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BOX Mayday HD
-https://live.uspeh.my/8434/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BOX Western HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BOX%20Western%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8417/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BOX Western HD
-https://live.uspeh.my/8417/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="BOX Ghost HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/BOX%20Ghost%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8428/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="1", BOX Ghost HD
-https://live.uspeh.my/8428/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Kernel TV Марвел сериалы HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/kernel_marvser.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9073/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", Kernel TV Марвел сериалы HD
-https://live.uspeh.my/9073/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Kernel TV Бумажный дом HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/kernel_bum_dom.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9052/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", Kernel TV Бумажный дом HD
-https://live.uspeh.my/9052/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Kernel TV Время HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/kernel_time.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9054/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", Kernel TV Время HD
-https://live.uspeh.my/9054/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Kernel TV Герой HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/kernel_geroy.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9055/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", Kernel TV Герой HD
-https://live.uspeh.my/9055/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Kernel TV Доктор HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/kernel_doctor.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9058/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", Kernel TV Доктор HD
-https://live.uspeh.my/9058/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Kernel TV Комедия HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/kernel_comedy.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9063/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", Kernel TV Комедия HD
-https://live.uspeh.my/9063/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Kernel TV Космос HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/kernel_kosmoc.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9064/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", Kernel TV Космос HD
-https://live.uspeh.my/9064/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Kernel TV Новинки HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/kernel_new_movies.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9077/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", Kernel TV Новинки HD
-https://live.uspeh.my/9077/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Kernel TV Сваты HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/kernel_svaty.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9080/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", Kernel TV Сваты HD
-https://live.uspeh.my/9080/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Kernel TV Марвел vs DC HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/kernel_marvel.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9071/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", Kernel TV Марвел vs DC HD
-https://live.uspeh.my/9071/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Kernel TV Счастливого нового года HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/kernel_happy_new_year.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9084/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", Kernel TV Счастливого нового года HD
-https://live.uspeh.my/9084/video.m3u8?token=XXM4p2j6rPXVpT18
-
-
-#EXTINF:-1 tvg-id="Перший HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/UA%20%D0%9F%D0%B5%D1%80%D1%88%D0%B8%D0%B9%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8273/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Перший HD UA
-https://live.uspeh.my/8273/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Прямий HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9F%D1%80%D1%8F%D0%BC%D0%B8%D0%B9%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8284/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Прямий HD UA
-https://live.uspeh.my/8284/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="1+1 Україна HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/1+1%20%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8482/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", 1+1 Україна HD UA
-https://live.uspeh.my/8482/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="1+1 МАРАФОН HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/1+1%20%D0%9C%D0%B0%D1%80%D0%B0%D1%84%D0%BE%D0%BD%20HD%20UA.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8116/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", 1+1 МАРАФОН HD UA
-https://live.uspeh.my/8116/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="2+2 HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/2+2%20HD%20UA.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8117/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", 2+2 HD UA
-https://live.uspeh.my/8117/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="ICTV 2 HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/ICTV%202%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8077/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", CTV  HD UA
-https://live.uspeh.my/8077/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="ДІМ HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%94%D1%96%D0%BC%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8211/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="3", ДІМ HD UA
-https://live.uspeh.my/8211/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="5 канал HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/5%20%D0%9A%D0%B0%D0%BD%D0%B0%D0%BB%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8093/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", 5 канал HD UA
-https://live.uspeh.my/8093/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="8 канал HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/8%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%20HD%20UA.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8334/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", 8 канал HD UA
-https://live.uspeh.my/8334/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Еспресо HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%AD%D1%81%D0%BF%D1%80%D0%B5%D1%81%D0%BE%20TV%20UA.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8243/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Еспресо HD UA
-https://live.uspeh.my/8243/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="24 канал HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B0%D0%BD%D0%B0%D0%BB%2024%20HD.png" catchup-days="0", 24 канал HD UA
-https://live.uspeh.my/8344/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="FREEДОМ HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/FREE%D0%94%D0%9E%D0%9C%20UATV.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8540/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", FREEДОМ HD UA
-https://live.uspeh.my/8540/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="RAZ 3 UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/raz.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8345/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="14", RAZ 3 UA
-https://live.uspeh.my/8345/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="ОЦЕ UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9E%D0%A6%D0%95%20HD.png" catchup-days="0", ОЦЕ UA
-https://live.uspeh.my/9324/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="К1 HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A1.png" catchup-days="0", К1 HD UA
-https://live.uspeh.my/9325/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="К2 HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A2.png" catchup-days="0", К2 HD UA
-https://live.uspeh.my/9326/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Zoom HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/Zoom%20HD.png" catchup-days="0", Zoom HD UA
-https://live.uspeh.my/9332/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Enter-фільм HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/Enter-%D1%84%D1%96%D0%BB%D1%8C%D0%BC%20HD%20UA.png" catchup-days="0", Enter-фільм HD UA
-https://live.uspeh.my/9327/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Бігуді UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%91%D1%96%D0%B3%D1%83%D0%B4%D1%96%20UA.png" catchup-days="0", Бігуді UA
-https://live.uspeh.my/9328/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Bolt HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/BOLT%20HD.png" catchup-days="0", Bolt HD UA
-https://live.uspeh.my/9329/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Star Cinema HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/Star%20Cinema%20HD%20UA.png" catchup-days="0", Star Cinema HD UA
-https://live.uspeh.my/9330/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Інтер HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%98%D0%BD%D1%82%D0%B5%D1%80%20UA.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8089/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Інтер HD UA
-https://live.uspeh.my/8089/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Рада HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D0%B0%D0%B4%D0%B0%20HD.png" catchup-days="0", Рада HD UA
-https://live.uspeh.my/8347/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="СТБ HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D0%A2%D0%91%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8090/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", ТБ HD UA
-https://live.uspeh.my/8090/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="ТЕТ HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A2%D0%95%D0%A2%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8138/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", ТЕТ HD UA
-https://live.uspeh.my/8138/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="НТН HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%A2%D0%9D.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8280/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", НТН HD UA
-https://live.uspeh.my/8280/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Новий канал HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%BE%D0%B2%D0%B8%D0%B9%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8130/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Канал HD UA
-https://live.uspeh.my/8130/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Мега HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9C%D0%B5%D0%B3%D0%B0%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8100/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Мега HD UA
-https://live.uspeh.my/8100/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="FILMUADRAMA HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/Film%20UA%20Drama.png" catchup-days="0", FILMUADRAMA HD UA
-https://live.uspeh.my/8314/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Суспільне Культура UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D1%83%D1%81%D0%BF%D1%96%D0%BB%D1%8C%D0%BD%D0%B5%20%D0%9A%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0%20HD.png" catchup-days="0", Суспільне Культура UA
-https://live.uspeh.my/8816/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Суспільне Спорт HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D1%83%D1%81%D0%BF%D1%96%D0%BB%D1%8C%D0%BD%D0%B5%20%D0%A1%D0%BF%D0%BE%D1%80%D1%82%20HD.png" catchup-days="0", Суспільне Спорт HD UA
-https://live.uspeh.my/8828/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Setanta Sports HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/Setanta%20Sports+%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8382/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Setanta Sports HD UA
-https://live.uspeh.my/8382/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Setanta Sports + HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/Setanta%20Sports%20Ukraine%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8329/video-${start}-${duration}.m3u8?token=XXM4p2j6rPXVpT18" timeshift="7", Setanta Sports + HD UA
-https://live.uspeh.my/8329/video.m3u8?token=XXM4p2j6rPXVpT18
-#EXTINF:-1 tvg-id="Sport 1 UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D0%BF%D0%BE%D1%80%D1%82-1%20UA.png" catchup-days="0", Sport 1 UA
-https://live.uspeh.my/8234/video.m3u8?token=XXM4p2j6rPXVpT18
-
-
 #EXTINF:-1 tvg-name="Перший HD" group-title="Україна-27.11",Перший HD
 http://s2.00x00.es/10600/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Інтер HD" group-title="Україна-27.11",Інтер HD
@@ -4029,3 +3369,199 @@ http://s2.00x00.es/21133/index.m3u8?token=0C0BB8C458E3
 http://s2.00x00.es/21134/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Eye Cyber" group-title="Фильмовые-тест",Eye Cyber
 http://s2.00x00.es/21135/index.m3u8?token=0C0BB8C458E3
+
+
+#EXTINF:-1 tvg-id="Antenna2000s.ru" tvg-name="ANTENNA Кино 2000-х" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/2000s/picon.png" group-title="ANTENNA (VPN)",ANTENNA Кино 2000-х
+https://live.antenna-tv.com/2000s/index.m3u8
+#EXTINF:-1 tvg-id="Antenna70S.ru" tvg-name="ANTENNA Кино 70-х" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/70s/picon.png" group-title="ANTENNA (VPN)",ANTENNA Кино 70-х
+https://live.antenna-tv.com/70s/index.m3u8
+#EXTINF:-1 tvg-id="Antenna80s.ru" tvg-name="ANTENNA Кино 80-х" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/80s/picon.png" group-title="ANTENNA (VPN)",ANTENNA Кино 80-х
+https://live.antenna-tv.com/80s/index.m3u8
+#EXTINF:-1 tvg-id="AntennaAmoral.ru" tvg-name="ANTENNA Аморал" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/amoral/picon.png" group-title="ANTENNA (VPN)",ANTENNA Аморал
+https://live.antenna-tv.com/amoral/index.m3u8
+#EXTINF:-1 tvg-id="AntennaAnime.ru" tvg-name="ANTENNA Аниме" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/anime/picon.png" group-title="ANTENNA (VPN)",ANTENNA Аниме
+https://live.antenna-tv.com/anime/index.m3u8
+#EXTINF:-1 tvg-id="AntennaMartialArts.ru" tvg-name="ANTENNA Боевые искусства" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boevye-iskusstva/picon.png" group-title="ANTENNA (VPN)",ANTENNA Боевые искусства
+https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
+#EXTINF:-1 tvg-id="AntennaDetective.ru" tvg-name="ANTENNA Детективы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detektivy/picon.png" group-title="ANTENNA (VPN)",ANTENNA Детективы
+https://live.antenna-tv.com/detektivy/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKids.ru" tvg-name="ANTENNA Детское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detskoe/picon.png" group-title="ANTENNA (VPN)",ANTENNA Детское кино
+https://live.antenna-tv.com/detskoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaFamily.ru" tvg-name="ANTENNA Для всей семьи" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/dlya-semi/picon.png" group-title="ANTENNA (VPN)",ANTENNA Для всей семьи
+https://live.antenna-tv.com/dlya-semi/index.m3u8
+#EXTINF:-1 tvg-id="AntennaEpos.ru" tvg-name="ANTENNA Эпосы и легенды" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/epos/picon.png" group-title="ANTENNA (VPN)",ANTENNA Эпосы и легенды
+https://live.antenna-tv.com/epos/index.m3u8
+#EXTINF:-1 tvg-id="AntennaEsheSvaty.ru" tvg-name="ещё Сваты" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-svaty/picon.png" group-title="ANTENNA (VPN)",ещё Сваты
+https://live.antenna-tv.com/eshe-svaty/index.m3u8
+#EXTINF:-1 tvg-id="AntennaFantasy.ru" tvg-name="ANTENNA Фэнтези" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/fentezi/picon.png" group-title="ANTENNA (VPN)",ANTENNA Фэнтези
+https://live.antenna-tv.com/fentezi/index.m3u8
+#EXTINF:-1 tvg-id="AntennaGollivudKlassika.ru" tvg-name="ANTENNA Голливудская классика" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/gollivud-klassika/picon.png" group-title="ANTENNA (VPN)",ANTENNA Голливудская классика
+https://live.antenna-tv.com/gollivud-klassika/index.m3u8
+#EXTINF:-1 tvg-id="AntennaHistory.ru" tvg-name="ANTENNA История" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/istoriya/picon.png" group-title="ANTENNA (VPN)",ANTENNA История
+https://live.antenna-tv.com/istoriya/index.m3u8
+#EXTINF:-1 tvg-id="AntennaDisaster.ru" tvg-name="ANTENNA Фильмы-катастрофы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/katastrofy/picon.png" group-title="ANTENNA (VPN)",ANTENNA Фильмы-катастрофы
+https://live.antenna-tv.com/katastrofy/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKitay.ru" tvg-name="ANTENNA Китай и Гонконг" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kitay/picon.png" group-title="ANTENNA (VPN)",ANTENNA Китай и Гонконг
+https://live.antenna-tv.com/kitay/index.m3u8
+#EXTINF:-1 tvg-id="AntennaComedy.ru" tvg-name="ANTENNA Комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii/picon.png" group-title="ANTENNA (VPN)",ANTENNA Комедии
+https://live.antenna-tv.com/komedii/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKomediiBoeviki.ru" tvg-name="ANTENNA Комедийные боевики" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-boeviki/picon.png" group-title="ANTENNA (VPN)",ANTENNA Комедийные боевики
+https://live.antenna-tv.com/komedii-boeviki/index.m3u8
+#EXTINF:-1 tvg-id="AntennaHorrorComedy.ru" tvg-name="ANTENNA Комедии ужасов" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-uzhasov/picon.png" group-title="ANTENNA (VPN)",ANTENNA Комедии ужасов
+https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKoreanCinema.ru" tvg-name="ANTENNA Корейское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/koreyskoe/picon.png" group-title="ANTENNA (VPN)",ANTENNA Корейское кино
+https://live.antenna-tv.com/koreyskoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaCrime.ru" tvg-name="ANTENNA Криминал" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kriminal-film/picon.png" group-title="ANTENNA (VPN)",ANTENNA Криминал
+https://live.antenna-tv.com/kriminal-film/index.m3u8
+#EXTINF:-1 tvg-id="AntennaMafia.ru" tvg-name="ANTENNA Мафия и гангстеры" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/mafiya/picon.png" group-title="ANTENNA (VPN)",ANTENNA Мафия и гангстеры
+https://live.antenna-tv.com/mafiya/index.m3u8
+#EXTINF:-1 tvg-id="AntennaMonstry.ru" tvg-name="ANTENNA Монстры и зомби" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/monstry/picon.png" group-title="ANTENNA (VPN)",ANTENNA Монстры и зомби
+https://live.antenna-tv.com/monstry/index.m3u8
+#EXTINF:-1 tvg-id="AntennaCartoons.ru" tvg-name="ANTENNA Мультфильмы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/multfilmy/picon.png" group-title="ANTENNA (VPN)",ANTENNA Мультфильмы
+https://live.antenna-tv.com/multfilmy/index.m3u8
+#EXTINF:-1 tvg-id="AntennaNemeckoe.ru" tvg-name="ANTENNA Немецкое кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/nemeckoe/picon.png" group-title="ANTENNA (VPN)",ANTENNA Немецкое кино
+https://live.antenna-tv.com/nemeckoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaNoir.ru" tvg-name="ANTENNA Нуар" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/noir/picon.png" group-title="ANTENNA (VPN)",ANTENNA Нуар
+https://live.antenna-tv.com/noir/index.m3u8
+#EXTINF:-1 tvg-id="AntennaNewReleases.ru" tvg-name="ANTENNA Новинки" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novinki/picon.png" group-title="ANTENNA (VPN)",ANTENNA Новинки
+https://live.antenna-tv.com/novinki/index.m3u8
+#EXTINF:-1 tvg-id="AntennaNewYear.ru" tvg-name="ANTENNA Новогоднее кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novogodnee/picon.png" group-title="ANTENNA (VPN)",ANTENNA Новогоднее кино
+https://live.antenna-tv.com/novogodnee/index.m3u8
+#EXTINF:-1 tvg-id="AntennaHeist.ru" tvg-name="ANTENNA Ограбления" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/ogrableniya/picon.png" group-title="ANTENNA (VPN)",ANTENNA Ограбления
+https://live.antenna-tv.com/ogrableniya/index.m3u8
+#EXTINF:-1 tvg-id="AntennaPodrostki.ru" tvg-name="ANTENNA Подростковое кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/podrostki/picon.png" group-title="ANTENNA (VPN)",ANTENNA Подростковое кино
+https://live.antenna-tv.com/podrostki/index.m3u8
+#EXTINF:-1 tvg-id="AntennaAdventure.ru" tvg-name="ANTENNA Приключения" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/priklyucheniya/picon.png" group-title="ANTENNA (VPN)",ANTENNA Приключения
+https://live.antenna-tv.com/priklyucheniya/index.m3u8
+#EXTINF:-1 tvg-id="AntennaRetroFantastika.ru" tvg-name="ANTENNA Ретро-фантастика" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/retro-fantastika/picon.png" group-title="ANTENNA (VPN)",ANTENNA Ретро-фантастика
+https://live.antenna-tv.com/retro-fantastika/index.m3u8
+#EXTINF:-1 tvg-id="AntennaRetro.ru" tvg-name="ANTENNA Ретро" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/retro-kino/picon.png" group-title="ANTENNA (VPN)",ANTENNA Ретро
+https://live.antenna-tv.com/retro-kino/index.m3u8
+#EXTINF:-1 tvg-id="AntennaRomcom.ru" tvg-name="ANTENNA Романтические комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/romkom/picon.png" group-title="ANTENNA (VPN)",ANTENNA Романтические комедии
+https://live.antenna-tv.com/romkom/index.m3u8
+#EXTINF:-1 tvg-id="AntennaRussianCinema.ru" tvg-name="ANTENNA Российское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/rossiyskoe/picon.png" group-title="ANTENNA (VPN)",ANTENNA Российское кино
+https://live.antenna-tv.com/rossiyskoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaRusskieKomedii.ru" tvg-name="ANTENNA Российские комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/russkie-komedii/picon.png" group-title="ANTENNA (VPN)",ANTENNA Российские комедии
+https://live.antenna-tv.com/russkie-komedii/index.m3u8
+#EXTINF:-1 tvg-id="AntennaFamilyComedy.ru" tvg-name="ANTENNA Семейные комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/semeynye-komedii/picon.png" group-title="ANTENNA (VPN)",ANTENNA Семейные комедии
+https://live.antenna-tv.com/semeynye-komedii/index.m3u8
+#EXTINF:-1 tvg-id="AntennaSpy.ru" tvg-name="ANTENNA Шпионское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/shpionskoe/picon.png" group-title="ANTENNA (VPN)",ANTENNA Шпионское кино
+https://live.antenna-tv.com/shpionskoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaSkandinavskoe.ru" tvg-name="ANTENNA Скандинавское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/skandinavskoe/picon.png" group-title="ANTENNA (VPN)",ANTENNA Скандинавское кино
+https://live.antenna-tv.com/skandinavskoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaFairyTales.ru" tvg-name="ANTENNA Сказки" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/skazki/picon.png" group-title="ANTENNA (VPN)",ANTENNA Сказки
+https://live.antenna-tv.com/skazki/index.m3u8
+#EXTINF:-1 tvg-id="AntennaSovetskieDetektivy.ru" tvg-name="ANTENNA Советские детективы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/sovetskie-detektivy/picon.png" group-title="ANTENNA (VPN)",ANTENNA Советские детективы
+https://live.antenna-tv.com/sovetskie-detektivy/index.m3u8
+#EXTINF:-1 tvg-id="AntennaSuperheroes.ru" tvg-name="ANTENNA Супергерои" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/supergeroi/picon.png" group-title="ANTENNA (VPN)",ANTENNA Супергерои
+https://live.antenna-tv.com/supergeroi/index.m3u8
+#EXTINF:-1 tvg-id="AntennaTureckoe.ru" tvg-name="ANTENNA Турецкое кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/tureckoe/picon.png" group-title="ANTENNA (VPN)",ANTENNA Турецкое кино
+https://live.antenna-tv.com/tureckoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaTyurma.ru" tvg-name="ANTENNA Тюрьма и побег" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/tyurma/picon.png" group-title="ANTENNA (VPN)",ANTENNA Тюрьма и побег
+https://live.antenna-tv.com/tyurma/index.m3u8
+#EXTINF:-1 tvg-id="AntennaHorror.ru" tvg-name="ANTENNA Ужасы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/uzhasy/picon.png" group-title="ANTENNA (VPN)",ANTENNA Ужасы
+https://live.antenna-tv.com/uzhasy/index.m3u8
+#EXTINF:-1 tvg-id="AntennaWesterns.ru" tvg-name="ANTENNA Вестерны" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vesterny/picon.png" group-title="ANTENNA (VPN)",ANTENNA Вестерны
+https://live.antenna-tv.com/vesterny/index.m3u8
+#EXTINF:-1 tvg-id="AntennaWar.ru" tvg-name="ANTENNA Военные" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/voennye/picon.png" group-title="ANTENNA (VPN)",ANTENNA Военные
+https://live.antenna-tv.com/voennye/index.m3u8
+#EXTINF:-1 tvg-id="AntennaVostochnayaEvropa.ru" tvg-name="ANTENNA Восточная Европа" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vostochnaya-evropa/picon.png" group-title="ANTENNA (VPN)",ANTENNA Восточная Европа
+https://live.antenna-tv.com/vostochnaya-evropa/index.m3u8
+#EXTINF:-1 tvg-id="AntennaWWII.ru" tvg-name="ANTENNA Великая Отечественная" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vov/picon.png" group-title="ANTENNA (VPN)",ANTENNA Великая Отечественная
+https://live.antenna-tv.com/vov/index.m3u8
+#EXTINF:-1 tvg-id="AntennaVyzhivanie.ru" tvg-name="ANTENNA Выживание" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vyzhivanie/picon.png" group-title="ANTENNA (VPN)",ANTENNA Выживание
+https://live.antenna-tv.com/vyzhivanie/index.m3u8
+#EXTINF:-1 tvg-id="AntennaYaponskoe.ru" tvg-name="ANTENNA Японское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/yaponskoe/picon.png" group-title="ANTENNA (VPN)",ANTENNA Японское кино
+https://live.antenna-tv.com/yaponskoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaZhenskoe.ru" tvg-name="ANTENNA Женское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/zhenskoe/picon.png" group-title="ANTENNA (VPN)",ANTENNA Женское кино
+https://live.antenna-tv.com/zhenskoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaAction.ru" tvg-name="ANTENNA Боевики" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boeviki/picon.png" group-title="ANTENNA (VPN)",ANTENNA Боевики
+https://live.antenna-tv.com/boeviki/index.m3u8
+#EXTINF:-1 tvg-id="AntennaRomance.ru" tvg-name="ANTENNA Мелодрамы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/melodramy/picon.png" group-title="ANTENNA (VPN)",ANTENNA Мелодрамы
+https://live.antenna-tv.com/melodramy/index.m3u8
+#EXTINF:-1 tvg-id="AntennaMyuzikly.ru" tvg-name="ANTENNA Мюзиклы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/myuzikly/picon.png" group-title="ANTENNA (VPN)",ANTENNA Мюзиклы
+https://live.antenna-tv.com/myuzikly/index.m3u8
+#EXTINF:-1 tvg-id="AntennaSovietComedy.ru" tvg-name="ANTENNA Советские комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/sovetskie-komedii/picon.png" group-title="ANTENNA (VPN)",ANTENNA Советские комедии
+https://live.antenna-tv.com/sovetskie-komedii/index.m3u8
+#EXTINF:-1 tvg-id="AntennaSovietCinema.ru" tvg-name="ANTENNA Советское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/sovetskoe/picon.png" group-title="ANTENNA (VPN)",ANTENNA Советское кино
+https://live.antenna-tv.com/sovetskoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaIndianCinema.ru" tvg-name="ANTENNA Индийское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/indiyskoe/picon.png" group-title="ANTENNA (VPN)",ANTENNA Индийское кино
+https://live.antenna-tv.com/indiyskoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaAziatskieUzhasy.ru" tvg-name="ANTENNA Азиатские ужасы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/aziatskie-uzhasy/picon.png" group-title="ANTENNA (VPN)",ANTENNA Азиатские ужасы
+https://live.antenna-tv.com/aziatskie-uzhasy/index.m3u8
+#EXTINF:-1 tvg-id="AntennaCrimeComedy.ru" tvg-name="ANTENNA Криминальные комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/krimkom/picon.png" group-title="ANTENNA (VPN)",ANTENNA Криминальные комедии
+https://live.antenna-tv.com/krimkom/index.m3u8
+#EXTINF:-1 tvg-id="AntennaMystic.ru" tvg-name="ANTENNA Мистика" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/mistika/picon.png" group-title="ANTENNA (VPN)",ANTENNA Мистика
+https://live.antenna-tv.com/mistika/index.m3u8
+#EXTINF:-1 tvg-id="AntennaTrueStories.ru" tvg-name="ANTENNA По реальным событиям" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/realnye-sobytiya/picon.png" group-title="ANTENNA (VPN)",ANTENNA По реальным событиям
+https://live.antenna-tv.com/realnye-sobytiya/index.m3u8
+#EXTINF:-1 tvg-id="AntennaSpace.ru" tvg-name="ANTENNA Космос и будущее" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kosmos/picon.png" group-title="ANTENNA (VPN)",ANTENNA Космос и будущее
+https://live.antenna-tv.com/kosmos/index.m3u8
+#EXTINF:-1 tvg-id="AntennaTopRated.ru" tvg-name="ANTENNA Высокий рейтинг" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/top-rating/picon.png" group-title="ANTENNA (VPN)",ANTENNA Высокий рейтинг
+https://live.antenna-tv.com/top-rating/index.m3u8
+#EXTINF:-1 tvg-id="AntennaPsychoThriller.ru" tvg-name="ANTENNA Психологические триллеры" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/psy-trillery/picon.png" group-title="ANTENNA (VPN)",ANTENNA Психологические триллеры
+https://live.antenna-tv.com/psy-trillery/index.m3u8
+#EXTINF:-1 tvg-id="AntennaProZhivotnyh.ru" tvg-name="ANTENNA Про животных" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/pro-zhivotnyh/picon.png" group-title="ANTENNA (VPN)",ANTENNA Про животных
+https://live.antenna-tv.com/pro-zhivotnyh/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKanadaAvstraliya.ru" tvg-name="ANTENNA Канада и Австралия" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kanada-avstraliya/picon.png" group-title="ANTENNA (VPN)",ANTENNA Канада и Австралия
+https://live.antenna-tv.com/kanada-avstraliya/index.m3u8
+#EXTINF:-1 tvg-id="AntennaEkranizacii.ru" tvg-name="ANTENNA Экранизации" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/ekranizacii/picon.png" group-title="ANTENNA (VPN)",ANTENNA Экранизации
+https://live.antenna-tv.com/ekranizacii/index.m3u8
+
+
+#EXTINF:-1 tvg-id="AntennaKadrBoevik.ru" tvg-name="КАДР Боевик" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-boevik/picon.png" group-title="КАДР (VPN)",КАДР Боевик
+https://live.antenna-tv.com/kadr-boevik/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrDetektiv.ru" tvg-name="КАДР Детектив" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-detektiv/picon.png" group-title="КАДР (VPN)",КАДР Детектив
+https://live.antenna-tv.com/kadr-detektiv/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrHity.ru" tvg-name="КАДР Хиты" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-hity/picon.png" group-title="КАДР (VPN)",КАДР Хиты
+https://live.antenna-tv.com/kadr-hity/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrMalyshi.ru" tvg-name="КАДР Малыши" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-malyshi/picon.png" group-title="КАДР (VPN)",КАДР Малыши
+https://live.antenna-tv.com/kadr-malyshi/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrMir.ru" tvg-name="КАДР Мир" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-mir/picon.png" group-title="КАДР (VPN)",КАДР Мир
+https://live.antenna-tv.com/kadr-mir/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrMult.ru" tvg-name="КАДР Мульт" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-mult/picon.png" group-title="КАДР (VPN)",КАДР Мульт
+https://live.antenna-tv.com/kadr-mult/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrNauka.ru" tvg-name="КАДР Наука" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-nauka/picon.png" group-title="КАДР (VPN)",КАДР Наука
+https://live.antenna-tv.com/kadr-nauka/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrNovinki.ru" tvg-name="КАДР Новинки" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-novinki/picon.png" group-title="КАДР (VPN)",КАДР Новинки
+https://live.antenna-tv.com/kadr-novinki/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrRodnoe.ru" tvg-name="КАДР Родное" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-rodnoe/picon.png" group-title="КАДР (VPN)",КАДР Родное
+https://live.antenna-tv.com/kadr-rodnoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrSovetskoe.ru" tvg-name="КАДР Советское" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-sovetskoe/picon.png" group-title="КАДР (VPN)",КАДР Советское
+https://live.antenna-tv.com/kadr-sovetskoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrTriller.ru" tvg-name="КАДР Триллер" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-triller/picon.png" group-title="КАДР (VPN)",КАДР Триллер
+https://live.antenna-tv.com/kadr-triller/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrUzhasy.ru" tvg-name="КАДР Ужасы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-uzhasy/picon.png" group-title="КАДР (VPN)",КАДР Ужасы
+https://live.antenna-tv.com/kadr-uzhasy/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrVoennoe.ru" tvg-name="КАДР Военное" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-voennoe/picon.png" group-title="КАДР (VPN)",КАДР Военное
+https://live.antenna-tv.com/kadr-voennoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrKino.ru" tvg-name="КАДР Кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-kino/picon.png" group-title="КАДР (VPN)",КАДР Кино
+https://live.antenna-tv.com/kadr-kino/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrKomediya.ru" tvg-name="КАДР Комедия" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-komediya/picon.png" group-title="КАДР (VPN)",КАДР Комедия
+https://live.antenna-tv.com/kadr-komediya/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrMelodrama.ru" tvg-name="КАДР Мелодрама" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-melodrama/picon.png" group-title="КАДР (VPN)",КАДР Мелодрама
+https://live.antenna-tv.com/kadr-melodrama/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrFantastika.ru" tvg-name="КАДР Фантастика" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-fantastika/picon.png" group-title="КАДР (VPN)",КАДР Фантастика
+https://live.antenna-tv.com/kadr-fantastika/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrPriklyucheniya.ru" tvg-name="КАДР Приключения" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-priklyucheniya/picon.png" group-title="КАДР (VPN)",КАДР Приключения
+https://live.antenna-tv.com/kadr-priklyucheniya/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrArthaus.ru" tvg-name="КАДР Артхаус" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-arthaus/picon.png" group-title="КАДР (VPN)",КАДР Артхаус
+https://live.antenna-tv.com/kadr-arthaus/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrKult.ru" tvg-name="КАДР Культ" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-kult/picon.png" group-title="КАДР (VPN)",КАДР Культ
+https://live.antenna-tv.com/kadr-kult/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrAnime.ru" tvg-name="КАДР Аниме" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-anime/picon.png" group-title="КАДР (VPN)",КАДР Аниме
+https://live.antenna-tv.com/kadr-anime/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrBollivud.ru" tvg-name="КАДР Болливуд" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-bollivud/picon.png" group-title="КАДР (VPN)",КАДР Болливуд
+https://live.antenna-tv.com/kadr-bollivud/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrTurciya.ru" tvg-name="КАДР Турция" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-turciya/picon.png" group-title="КАДР (VPN)",КАДР Турция
+https://live.antenna-tv.com/kadr-turciya/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrSemya.ru" tvg-name="КАДР Семья" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-semya/picon.png" group-title="КАДР (VPN)",КАДР Семья
+https://live.antenna-tv.com/kadr-semya/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrDok.ru" tvg-name="КАДР Док" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-dok/picon.png" group-title="КАДР (VPN)",КАДР Док
+https://live.antenna-tv.com/kadr-dok/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrIstoriya.ru" tvg-name="КАДР История" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-istoriya/picon.png" group-title="КАДР (VPN)",КАДР История
+https://live.antenna-tv.com/kadr-istoriya/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrPriroda.ru" tvg-name="КАДР Природа" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-priroda/picon.png" group-title="КАДР (VPN)",КАДР Природа
+https://live.antenna-tv.com/kadr-priroda/index.m3u8
+#EXTINF:-1 tvg-id="AntennaAziatskieBoeviki.ru" tvg-name="ANTENNA Азиатские боевики" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/aziatskie-boeviki/picon.png" group-title="ANTENNA (VPN)",ANTENNA Азиатские боевики
+https://live.antenna-tv.com/aziatskie-boeviki/index.m3u8
