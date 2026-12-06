@@ -149,6 +149,18 @@ async function main() {
   );
 
   await processPlaylist(
+    'http://b8f0a4430b68.goodstreem.org/playlists/uplist/f82d4e23cdf8f99745ceeca29a791310/playlist.m3u8?p=1',
+    '',                                   // одна категория (строка)
+    'GODSTREAM.m3u'
+  );
+
+  await processPlaylist(
+    'http://372e59761150.yourlistbest.net/playlists/uplist/883c53502e27ba4003ee1c06fbd00024/playlist.m3u8?p=1',
+    '',                                   // одна категория (строка)
+    'YBT.m3u'
+  );
+
+  await processPlaylist(
     'http://26d7a5136393.zatikov.net/playlists/uplist/afeeea5a979e447329498bc9fc88716e/playlist.m3u8?raw=1',
     'взрослые',                                   // одна категория (строка)
     'm3url-tv.m3u'
