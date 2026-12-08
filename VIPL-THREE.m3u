@@ -194,12 +194,6 @@ http://u.vipl.one/high/734xh9cn6p/88.m3u8
 #EXTINF:0 tvg-id="89" tvg-logo="http://epg.cdntv.online/img/89.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Кино", CINEMA
 #EXTGRP:Кино
 http://u.vipl.one/high/734xh9cn6p/89.m3u8
-#EXTINF:0 tvg-id="90" tvg-logo="http://epg.cdntv.online/img/90.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Кино", FilmBox
-#EXTGRP:Кино
-http://u.vipl.one/high/734xh9cn6p/90.m3u8
-#EXTINF:0 tvg-id="91" tvg-logo="http://epg.cdntv.online/img/91.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Кино", Filmbox Arthouse
-#EXTGRP:Кино
-http://u.vipl.one/high/734xh9cn6p/91.m3u8
 #EXTINF:0 tvg-id="92" tvg-logo="http://epg.cdntv.online/img/92.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Кино", FX
 #EXTGRP:Кино
 http://u.vipl.one/high/734xh9cn6p/92.m3u8
@@ -269,9 +263,6 @@ http://u.vipl.one/high/734xh9cn6p/118.m3u8
 #EXTINF:0 tvg-id="119" tvg-logo="http://epg.cdntv.online/img/119.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Кино", Кинокомедия
 #EXTGRP:Кино
 http://u.vipl.one/high/734xh9cn6p/119.m3u8
-#EXTINF:0 tvg-id="120" tvg-logo="http://epg.cdntv.online/img/120.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Кино", Киномикс
-#EXTGRP:Кино
-http://u.vipl.one/high/734xh9cn6p/120.m3u8
 #EXTINF:0 tvg-id="122" tvg-logo="http://epg.cdntv.online/img/122.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Кино", Киносвидание
 #EXTGRP:Кино
 http://u.vipl.one/high/734xh9cn6p/122.m3u8
@@ -940,9 +931,6 @@ http://u.vipl.one/high/734xh9cn6p/491.m3u8
 #EXTINF:0 tvg-id="496" tvg-logo="http://epg.cdntv.online/img/496.png" group-title="Музыкальные", Музыка Первого
 #EXTGRP:Музыкальные
 http://u.vipl.one/high/734xh9cn6p/496.m3u8
-#EXTINF:0 tvg-id="497" tvg-logo="http://epg.cdntv.online/img/497.png" group-title="Музыкальные", Радио Шансон
-#EXTGRP:Музыкальные
-http://u.vipl.one/high/734xh9cn6p/497.m3u8
 #EXTINF:0 tvg-id="498" tvg-logo="http://epg.cdntv.online/img/498.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Кино", A2
 #EXTGRP:Кино
 http://u.vipl.one/high/734xh9cn6p/498.m3u8
