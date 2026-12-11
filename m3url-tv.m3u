@@ -338,6 +338,30 @@ http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/32243/index.m3u8
 #EXTINF:0 tvg-rec="7",VF Сериалы Турции
 #EXTGRP:кино
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/9123/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Скорая помощь
+#EXTGRP:кино
+http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/134/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Пёс
+#EXTGRP:кино
+http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/165/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Пять минут тишины
+#EXTGRP:кино
+http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/166/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Первый отдел
+#EXTGRP:кино
+http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/167/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Шеф
+#EXTGRP:кино
+http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/168/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Невский
+#EXTGRP:кино
+http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/169/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Балабол
+#EXTGRP:кино
+http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/170/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Следствие вели...
+#EXTGRP:кино
+http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/172/index.m3u8
 #EXTINF:0 tvg-rec="0",VF Вестерн
 #EXTGRP:кино
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/31553/index.m3u8
@@ -395,7 +419,7 @@ http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/17051/index.m3u8
 #EXTINF:0 tvg-rec="0",NOW Series HD
 #EXTGRP:кино
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/15102/index.m3u8
-#EXTINF:0 tvg-rec="0",Duo 3 HD LT
+#EXTINF:0 tvg-rec="0",Duo Crime HD LT
 #EXTGRP:кино
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/20026/index.m3u8
 #EXTINF:0 tvg-rec="0",Turkish Dramas 3 HD IL
@@ -2207,6 +2231,12 @@ http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/2336/index.m3u8
 #EXTINF:0 tvg-rec="7",Моя Стихия
 #EXTGRP:познавательные
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/9221/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Своя игра
+#EXTGRP:познавательные
+http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/171/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Ты супер!
+#EXTGRP:познавательные
+http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/173/index.m3u8
 #EXTINF:0 tvg-rec="3",Еда
 #EXTGRP:познавательные
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/6009/index.m3u8
@@ -3566,7 +3596,7 @@ http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/7241/index.m3u8
 #EXTINF:0 tvg-rec="0",Arena Sport 1 FHD HR
 #EXTGRP:спорт
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/7263/index.m3u8
-#EXTINF:0 tvg-rec="0",Arena Sport 2 FHD HR
+#EXTINF:0 tvg-rec="0",Arena Sport 2 HD RS
 #EXTGRP:спорт
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/7264/index.m3u8
 #EXTINF:0 tvg-rec="0",Arena Sport 3 FHD HR
@@ -5213,7 +5243,7 @@ http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/12103/index.m3u8
 #EXTINF:0 tvg-rec="0",V Sport Motor SE
 #EXTGRP:другие
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/12104/index.m3u8
-#EXTINF:0 tvg-rec="0",Duo 3 HD EE
+#EXTINF:0 tvg-rec="0",Duo Crime HD EE
 #EXTGRP:другие
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/14129/index.m3u8
 #EXTINF:0 tvg-rec="0",ETV2 HD EE
@@ -5735,10 +5765,10 @@ http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/18013/index.m3u8
 #EXTINF:0 tvg-rec="0",8TV HD LV
 #EXTGRP:другие
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/18014/index.m3u8
-#EXTINF:0 tvg-rec="0",Duo 3 HD LV
+#EXTINF:0 tvg-rec="0",Duo Crime HD LV
 #EXTGRP:другие
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/18017/index.m3u8
-#EXTINF:0 tvg-rec="0",Duo 6 HD LV
+#EXTINF:0 tvg-rec="0",Duo Comedy HD LV
 #EXTGRP:другие
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/18018/index.m3u8
 #EXTINF:0 tvg-rec="0",KidZone Max HD LV
@@ -5837,7 +5867,7 @@ http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/19089/index.m3u8
 #EXTINF:0 tvg-rec="0",Italiana HD IT
 #EXTGRP:другие
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/19090/index.m3u8
-#EXTINF:0 tvg-rec="0",Offener Kanal Wernigerode DE
+#EXTINF:0 tvg-rec="0",Rai 4K IT
 #EXTGRP:другие
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/19091/index.m3u8
 #EXTINF:0 tvg-rec="0",Rai Gulp HD IT
@@ -5885,7 +5915,7 @@ http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/19230/index.m3u8
 #EXTINF:0 tvg-rec="0",Евразия HD (Орск)
 #EXTGRP:другие
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/19236/index.m3u8
-#EXTINF:0 tvg-rec="0",ЖИВИ! HD
+#EXTINF:0 tvg-rec="0",ЖИВИ!
 #EXTGRP:другие
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/19252/index.m3u8
 #EXTINF:0 tvg-rec="0",Югра
@@ -5972,7 +6002,7 @@ http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/20039/index.m3u8
 #EXTINF:0 tvg-rec="0",Cartoonito DE
 #EXTGRP:другие
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/20042/index.m3u8
-#EXTINF:0 tvg-rec="0",Nick Jr. HD DE
+#EXTINF:0 tvg-rec="0",NickToons HD DE
 #EXTGRP:другие
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/20043/index.m3u8
 #EXTINF:0 tvg-rec="0",Sky Cinema Premiere DE
@@ -6101,9 +6131,6 @@ http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/31313/index.m3u8
 #EXTINF:0 tvg-rec="0",Eurosport 1 HD DE
 #EXTGRP:другие
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/31314/index.m3u8
-#EXTINF:0 tvg-rec="0",Eurosport 2 HD DE
-#EXTGRP:другие
-http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/31315/index.m3u8
 #EXTINF:0 tvg-rec="0",Fashion TV HD DE
 #EXTGRP:другие
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/31316/index.m3u8
@@ -7082,7 +7109,7 @@ http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/10021/index.m3u8
 #EXTINF:0 tvg-rec="0",ТНТ HD 50
 #EXTGRP:HD
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/10024/index.m3u8
-#EXTINF:0 tvg-rec="0",FoodTime HD 50
+#EXTINF:0 tvg-rec="0",Fon TV HD
 #EXTGRP:HD
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/10025/index.m3u8
 #EXTINF:0 tvg-rec="0",Матч! Футбол 2 HD 50
@@ -7670,9 +7697,6 @@ http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/147/index.m3u8
 #EXTINF:0 tvg-rec="3",Brazzers TV Europe Россия
 #EXTGRP:взрослые
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/910/index.m3u8
-#EXTINF:0 tvg-rec="0",Соблазн
-#EXTGRP:взрослые
-http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/1064/index.m3u8
 #EXTINF:0 tvg-rec="3",RedLight HD
 #EXTGRP:взрослые
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/242/index.m3u8
@@ -8561,9 +8585,6 @@ http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/9010/index.m3u8
 #EXTINF:0 tvg-rec="7",Russian Extreme HD orig
 #EXTGRP:HD Orig
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/9042/index.m3u8
-#EXTINF:0 tvg-rec="7",Легенда
-#EXTGRP:HD Orig
-http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/9055/index.m3u8
 #EXTINF:0 tvg-rec="7",Старт HD orig
 #EXTGRP:HD Orig
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/9083/index.m3u8

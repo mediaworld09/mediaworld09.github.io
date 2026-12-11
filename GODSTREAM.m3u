@@ -1085,6 +1085,30 @@ http://lidqvlau.lunexas.top/iptv/LS7TAYFMUGNCNVCPFTD3C7LC/32243/index.m3u8
 #EXTINF:0 tvg-rec="7",VF Сериалы Турции
 #EXTGRP:Кино
 http://lidqvlau.lunexas.top/iptv/LS7TAYFMUGNCNVCPFTD3C7LC/9123/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Скорая помощь
+#EXTGRP:Кино
+http://lidqvlau.lunexas.top/iptv/LS7TAYFMUGNCNVCPFTD3C7LC/134/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Пёс
+#EXTGRP:Кино
+http://lidqvlau.lunexas.top/iptv/LS7TAYFMUGNCNVCPFTD3C7LC/165/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Пять минут тишины
+#EXTGRP:Кино
+http://lidqvlau.lunexas.top/iptv/LS7TAYFMUGNCNVCPFTD3C7LC/166/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Первый отдел
+#EXTGRP:Кино
+http://lidqvlau.lunexas.top/iptv/LS7TAYFMUGNCNVCPFTD3C7LC/167/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Шеф
+#EXTGRP:Кино
+http://lidqvlau.lunexas.top/iptv/LS7TAYFMUGNCNVCPFTD3C7LC/168/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Невский
+#EXTGRP:Кино
+http://lidqvlau.lunexas.top/iptv/LS7TAYFMUGNCNVCPFTD3C7LC/169/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Балабол
+#EXTGRP:Кино
+http://lidqvlau.lunexas.top/iptv/LS7TAYFMUGNCNVCPFTD3C7LC/170/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Следствие вели...
+#EXTGRP:Кино
+http://lidqvlau.lunexas.top/iptv/LS7TAYFMUGNCNVCPFTD3C7LC/172/index.m3u8
 #EXTINF:0 tvg-rec="0",VF Вестерн
 #EXTGRP:Кино
 http://lidqvlau.lunexas.top/iptv/LS7TAYFMUGNCNVCPFTD3C7LC/31553/index.m3u8
@@ -3614,9 +3638,6 @@ http://lidqvlau.lunexas.top/iptv/LS7TAYFMUGNCNVCPFTD3C7LC/6554/index.m3u8
 #EXTINF:0 tvg-rec="7",Russian Extreme HD orig
 #EXTGRP:Спорт
 http://lidqvlau.lunexas.top/iptv/LS7TAYFMUGNCNVCPFTD3C7LC/9042/index.m3u8
-#EXTINF:0 tvg-rec="7",Легенда
-#EXTGRP:Спорт
-http://lidqvlau.lunexas.top/iptv/LS7TAYFMUGNCNVCPFTD3C7LC/9055/index.m3u8
 #EXTINF:0 tvg-rec="7",Старт HD orig
 #EXTGRP:Спорт
 http://lidqvlau.lunexas.top/iptv/LS7TAYFMUGNCNVCPFTD3C7LC/9083/index.m3u8
@@ -4985,6 +5006,12 @@ http://lidqvlau.lunexas.top/iptv/LS7TAYFMUGNCNVCPFTD3C7LC/31548/index.m3u8
 #EXTINF:0 tvg-rec="3",National Geographic orig
 #EXTGRP:Познавательные
 http://lidqvlau.lunexas.top/iptv/LS7TAYFMUGNCNVCPFTD3C7LC/2336/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Своя игра
+#EXTGRP:Познавательные
+http://lidqvlau.lunexas.top/iptv/LS7TAYFMUGNCNVCPFTD3C7LC/171/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Ты супер!
+#EXTGRP:Познавательные
+http://lidqvlau.lunexas.top/iptv/LS7TAYFMUGNCNVCPFTD3C7LC/173/index.m3u8
 #EXTINF:0 tvg-rec="7",РЖД ТВ
 #EXTGRP:Познавательные
 http://lidqvlau.lunexas.top/iptv/LS7TAYFMUGNCNVCPFTD3C7LC/9118/index.m3u8
@@ -5555,7 +5582,7 @@ http://lidqvlau.lunexas.top/iptv/LS7TAYFMUGNCNVCPFTD3C7LC/9285/index.m3u8
 #EXTINF:0 tvg-rec="0",Моя Стихия HD
 #EXTGRP:Познавательные
 http://lidqvlau.lunexas.top/iptv/LS7TAYFMUGNCNVCPFTD3C7LC/7349/index.m3u8
-#EXTINF:0 tvg-rec="0",FoodTime HD 50
+#EXTINF:0 tvg-rec="0",Fon TV HD
 #EXTGRP:Познавательные
 http://lidqvlau.lunexas.top/iptv/LS7TAYFMUGNCNVCPFTD3C7LC/10025/index.m3u8
 #EXTINF:0 tvg-rec="0",Liberty BBC FHD
@@ -5621,7 +5648,7 @@ http://lidqvlau.lunexas.top/iptv/LS7TAYFMUGNCNVCPFTD3C7LC/18195/index.m3u8
 #EXTINF:0 tvg-rec="0",MM Translation HD
 #EXTGRP:Познавательные
 http://lidqvlau.lunexas.top/iptv/LS7TAYFMUGNCNVCPFTD3C7LC/18196/index.m3u8
-#EXTINF:0 tvg-rec="0",ЖИВИ! HD
+#EXTINF:0 tvg-rec="0",ЖИВИ!
 #EXTGRP:Познавательные
 http://lidqvlau.lunexas.top/iptv/LS7TAYFMUGNCNVCPFTD3C7LC/19252/index.m3u8
 #EXTINF:0 tvg-rec="0",Точка.РФ HD
@@ -6338,7 +6365,7 @@ http://lidqvlau.lunexas.top/iptv/LS7TAYFMUGNCNVCPFTD3C7LC/6404/index.m3u8
 #EXTINF:0 tvg-rec="0",ETV HD EE
 #EXTGRP:Эстония | Estonia
 http://lidqvlau.lunexas.top/iptv/LS7TAYFMUGNCNVCPFTD3C7LC/12011/index.m3u8
-#EXTINF:0 tvg-rec="0",Duo 3 HD EE
+#EXTINF:0 tvg-rec="0",Duo Crime HD EE
 #EXTGRP:Эстония | Estonia
 http://lidqvlau.lunexas.top/iptv/LS7TAYFMUGNCNVCPFTD3C7LC/14129/index.m3u8
 #EXTINF:0 tvg-rec="0",ETV2 HD EE

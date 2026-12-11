@@ -1085,6 +1085,30 @@ http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/32243/index.m3u8
 #EXTINF:0 tvg-rec="3",VF Сериалы Турции
 #EXTGRP:Кино
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/9123/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Скорая помощь
+#EXTGRP:Кино
+http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/134/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Пёс
+#EXTGRP:Кино
+http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/165/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Пять минут тишины
+#EXTGRP:Кино
+http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/166/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Первый отдел
+#EXTGRP:Кино
+http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/167/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Шеф
+#EXTGRP:Кино
+http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/168/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Невский
+#EXTGRP:Кино
+http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/169/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Балабол
+#EXTGRP:Кино
+http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/170/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Следствие вели...
+#EXTGRP:Кино
+http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/172/index.m3u8
 #EXTINF:0 tvg-rec="0",VF Вестерн
 #EXTGRP:Кино
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/31553/index.m3u8
@@ -1985,7 +2009,7 @@ http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/11043/index.m3u8
 #EXTINF:0 tvg-rec="7",BCU Stars HD
 #EXTGRP:Кино
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/11044/index.m3u8
-#EXTINF:0 tvg-rec="7",BCU Ultra 4K
+#EXTINF:0 tvg-rec="7",BCU Ultra 4K HDR
 #EXTGRP:Кино
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/11045/index.m3u8
 #EXTINF:0 tvg-rec="7",BCU RuSerial HD
@@ -1997,7 +2021,7 @@ http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/11047/index.m3u8
 #EXTINF:0 tvg-rec="7",BCU Criminal HDR
 #EXTGRP:Кино
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/11048/index.m3u8
-#EXTINF:0 tvg-rec="0",BCU Premiere Ultra 4K
+#EXTINF:0 tvg-rec="0",BCU Premiere 4K HDR
 #EXTGRP:Кино
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/15023/index.m3u8
 #EXTINF:0 tvg-rec="0",BCU Media HD OLD
@@ -2885,7 +2909,7 @@ http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/20155/index.m3u8
 #EXTINF:0 tvg-rec="0",BOX Fantasy HD
 #EXTGRP:Кино
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/20156/index.m3u8
-#EXTINF:0 tvg-rec="0",BOX Premiere 4K
+#EXTINF:0 tvg-rec="0",BCU Premiere+ 4K HDR
 #EXTGRP:Кино
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/20157/index.m3u8
 #EXTINF:0 tvg-rec="0",BOX Remast 4K
@@ -3614,9 +3638,6 @@ http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/6554/index.m3u8
 #EXTINF:0 tvg-rec="3",Russian Extreme HD orig
 #EXTGRP:Спорт
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/9042/index.m3u8
-#EXTINF:0 tvg-rec="3",Легенда
-#EXTGRP:Спорт
-http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/9055/index.m3u8
 #EXTINF:0 tvg-rec="3",Старт HD orig
 #EXTGRP:Спорт
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/9083/index.m3u8
@@ -4985,6 +5006,12 @@ http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/31548/index.m3u8
 #EXTINF:0 tvg-rec="3",National Geographic orig
 #EXTGRP:Познавательные
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/2336/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Своя игра
+#EXTGRP:Познавательные
+http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/171/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Ты супер!
+#EXTGRP:Познавательные
+http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/173/index.m3u8
 #EXTINF:0 tvg-rec="3",РЖД ТВ
 #EXTGRP:Познавательные
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/9118/index.m3u8
@@ -5555,7 +5582,7 @@ http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/9285/index.m3u8
 #EXTINF:0 tvg-rec="0",Моя Стихия HD
 #EXTGRP:Познавательные
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/7349/index.m3u8
-#EXTINF:0 tvg-rec="0",FoodTime HD 50
+#EXTINF:0 tvg-rec="0",Fon TV HD
 #EXTGRP:Познавательные
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/10025/index.m3u8
 #EXTINF:0 tvg-rec="0",Liberty BBC FHD
@@ -5621,7 +5648,7 @@ http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/18195/index.m3u8
 #EXTINF:0 tvg-rec="0",MM Translation HD
 #EXTGRP:Познавательные
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/18196/index.m3u8
-#EXTINF:0 tvg-rec="0",ЖИВИ! HD
+#EXTINF:0 tvg-rec="0",ЖИВИ!
 #EXTGRP:Познавательные
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/19252/index.m3u8
 #EXTINF:0 tvg-rec="0",Точка.РФ HD
@@ -6983,7 +7010,7 @@ http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/20039/index.m3u8
 #EXTINF:0 tvg-rec="0",Cartoonito DE
 #EXTGRP:Германия | Germany
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/20042/index.m3u8
-#EXTINF:0 tvg-rec="0",Nick Jr. HD DE
+#EXTINF:0 tvg-rec="0",NickToons HD DE
 #EXTGRP:Германия | Germany
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/20043/index.m3u8
 #EXTINF:0 tvg-rec="0",Sky Cinema Premiere DE
@@ -7073,9 +7100,6 @@ http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/31313/index.m3u8
 #EXTINF:0 tvg-rec="0",Eurosport 1 HD DE
 #EXTGRP:Германия | Germany
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/31314/index.m3u8
-#EXTINF:0 tvg-rec="0",Eurosport 2 HD DE
-#EXTGRP:Германия | Germany
-http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/31315/index.m3u8
 #EXTINF:0 tvg-rec="0",Fashion TV HD DE
 #EXTGRP:Германия | Germany
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/31316/index.m3u8
@@ -8417,7 +8441,7 @@ http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/19089/index.m3u8
 #EXTINF:0 tvg-rec="0",Italiana HD IT
 #EXTGRP:Италия | Italy
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/19090/index.m3u8
-#EXTINF:0 tvg-rec="0",Offener Kanal Wernigerode DE
+#EXTINF:0 tvg-rec="0",Rai 4K IT
 #EXTGRP:Италия | Italy
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/19091/index.m3u8
 #EXTINF:0 tvg-rec="0",Rai Gulp HD IT
@@ -8897,10 +8921,10 @@ http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/18015/index.m3u8
 #EXTINF:0 tvg-rec="0",Best4Sport HD LV
 #EXTGRP:Латвия | Latvia
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/18016/index.m3u8
-#EXTINF:0 tvg-rec="0",Duo 3 HD LV
+#EXTINF:0 tvg-rec="0",Duo Crime HD LV
 #EXTGRP:Латвия | Latvia
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/18017/index.m3u8
-#EXTINF:0 tvg-rec="0",Duo 6 HD LV
+#EXTINF:0 tvg-rec="0",Duo Comedy HD LV
 #EXTGRP:Латвия | Latvia
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/18018/index.m3u8
 #EXTINF:0 tvg-rec="0",KidZone Max HD LV
@@ -8927,7 +8951,7 @@ http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/18026/index.m3u8
 #EXTINF:0 tvg-rec="0",TV6 LV
 #EXTGRP:Латвия | Latvia
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/18027/index.m3u8
-#EXTINF:0 tvg-rec="0",Duo 3 HD LT
+#EXTINF:0 tvg-rec="0",Duo Crime HD LT
 #EXTGRP:Литва | Lithuania
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/20026/index.m3u8
 #EXTINF:0 tvg-rec="3",Sport 1 LT
@@ -9635,7 +9659,7 @@ http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/6946/index.m3u8
 #EXTINF:0 tvg-rec="3",National 24 Plus RO
 #EXTGRP:Румыния | Romania
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/6947/index.m3u8
-#EXTINF:0 tvg-rec="3",FilmBox+ Comedy RO
+#EXTINF:0 tvg-rec="3",FilmBox+ One RO
 #EXTGRP:Румыния | Romania
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/6948/index.m3u8
 #EXTINF:0 tvg-rec="3",AMC RO
@@ -9869,7 +9893,7 @@ http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/7040/index.m3u8
 #EXTINF:0 tvg-rec="3",Nick Jr. RO
 #EXTGRP:Румыния | Romania
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/7042/index.m3u8
-#EXTINF:0 tvg-rec="3",FilmBox+ Emotion FHD RO
+#EXTINF:0 tvg-rec="3",FilmBox+ Hits RO
 #EXTGRP:Румыния | Romania
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/7043/index.m3u8
 #EXTINF:0 tvg-rec="3",FilmBox+ Comedy HD RO
@@ -11375,7 +11399,7 @@ http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/32294/index.m3u8
 #EXTINF:0 tvg-rec="0",Arena Sport 1 FHD HR
 #EXTGRP:Хорватия | Croatia
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/7263/index.m3u8
-#EXTINF:0 tvg-rec="0",Arena Sport 2 FHD HR
+#EXTINF:0 tvg-rec="0",Arena Sport 2 HD RS
 #EXTGRP:Хорватия | Croatia
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/7264/index.m3u8
 #EXTINF:0 tvg-rec="0",Arena Sport 3 FHD HR
@@ -11648,7 +11672,7 @@ http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/6404/index.m3u8
 #EXTINF:0 tvg-rec="0",ETV HD EE
 #EXTGRP:Эстония | Estonia
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/12011/index.m3u8
-#EXTINF:0 tvg-rec="0",Duo 3 HD EE
+#EXTINF:0 tvg-rec="0",Duo Crime HD EE
 #EXTGRP:Эстония | Estonia
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/14129/index.m3u8
 #EXTINF:0 tvg-rec="0",ETV2 HD EE
