@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U url-tvg="http://cdn.epg.one/epg.xml.gz"
 #EXTINF:0 tvg-rec="0",Первый канал UHD
 #EXTGRP:новости
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/19241/index.m3u8

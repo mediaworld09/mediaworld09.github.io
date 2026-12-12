@@ -1384,12 +1384,6 @@ http://u.vipl.one/high/wih4sryefm/755.m3u8
 #EXTINF:0 tvg-id="759" tvg-logo="http://epg.cdntv.online/img/759.png" group-title="Украина", ПЕРШИЙ
 #EXTGRP:Украина
 http://u.vipl.one/high/wih4sryefm/759.m3u8
-#EXTINF:0 tvg-id="761" tvg-logo="http://epg.cdntv.online/img/761.png" group-title="Украина", KVARTAL TV
-#EXTGRP:Украина
-http://u.vipl.one/high/wih4sryefm/761.m3u8
-#EXTINF:0 tvg-id="768" tvg-logo="http://epg.cdntv.online/img/768.png" group-title="Украина", Fashion TV HD Ukraine
-#EXTGRP:Украина
-http://u.vipl.one/high/wih4sryefm/768.m3u8
 #EXTINF:0 tvg-id="770" tvg-logo="http://epg.cdntv.online/img/770.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Беларусь", Беларусь 1
 #EXTGRP:Беларусь
 http://u.vipl.one/high/wih4sryefm/770.m3u8
@@ -1417,42 +1411,18 @@ http://u.vipl.one/high/wih4sryefm/782.m3u8
 #EXTINF:0 tvg-id="784" tvg-logo="http://epg.cdntv.online/img/784.png" group-title="Израиль", ערוץ הידברות
 #EXTGRP:Израиль
 http://u.vipl.one/high/wih4sryefm/784.m3u8
-#EXTINF:0 tvg-id="785" tvg-logo="http://epg.cdntv.online/img/785.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Украина", Интер
+#EXTINF:0 tvg-id="785" tvg-logo="http://epg.cdntv.online/img/785.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Украина", Интер Плюс
 #EXTGRP:Украина
 http://u.vipl.one/high/wih4sryefm/785.m3u8
-#EXTINF:0 tvg-id="789" tvg-logo="http://epg.cdntv.online/img/789.png" group-title="Украина", Прямой HD
-#EXTGRP:Украина
-http://u.vipl.one/high/wih4sryefm/789.m3u8
-#EXTINF:0 tvg-id="793" tvg-logo="http://epg.cdntv.online/img/793.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Украина", УНІАН HD
-#EXTGRP:Украина
-http://u.vipl.one/high/wih4sryefm/793.m3u8
-#EXTINF:0 tvg-id="799" tvg-logo="http://epg.cdntv.online/img/799.png" group-title="Украина", Zoom
-#EXTGRP:Украина
-http://u.vipl.one/high/wih4sryefm/799.m3u8
 #EXTINF:0 tvg-id="800" tvg-logo="http://epg.cdntv.online/img/800.png" group-title="Украина", Сварожичи
 #EXTGRP:Украина
 http://u.vipl.one/high/wih4sryefm/800.m3u8
 #EXTINF:0 tvg-id="801" tvg-logo="http://epg.cdntv.online/img/801.png" group-title="Украина", 8 Канал
 #EXTGRP:Украина
 http://u.vipl.one/high/wih4sryefm/801.m3u8
-#EXTINF:0 tvg-id="810" tvg-logo="http://epg.cdntv.online/img/810.png" group-title="Украина", Суспільне Дніпро
-#EXTGRP:Украина
-http://u.vipl.one/high/wih4sryefm/810.m3u8
-#EXTINF:0 tvg-id="811" tvg-logo="http://epg.cdntv.online/img/811.png" group-title="Украина", Суспільне Запоріжжя
-#EXTGRP:Украина
-http://u.vipl.one/high/wih4sryefm/811.m3u8
-#EXTINF:0 tvg-id="812" tvg-logo="http://epg.cdntv.online/img/812.png" group-title="Украина", Суспільне Культура
-#EXTGRP:Украина
-http://u.vipl.one/high/wih4sryefm/812.m3u8
 #EXTINF:0 tvg-id="819" tvg-logo="http://epg.cdntv.online/img/819.png" group-title="Украина", Eu Music HD
 #EXTGRP:Украина
 http://u.vipl.one/high/wih4sryefm/819.m3u8
-#EXTINF:0 tvg-id="830" tvg-logo="http://epg.cdntv.online/img/830.png" group-title="Украина", М1 HD
-#EXTGRP:Украина
-http://u.vipl.one/high/wih4sryefm/830.m3u8
-#EXTINF:0 tvg-id="834" tvg-logo="http://epg.cdntv.online/img/834.png" group-title="Украина", OBOZREVATEL HD
-#EXTGRP:Украина
-http://u.vipl.one/high/wih4sryefm/834.m3u8
 #EXTINF:0 tvg-id="846" tvg-logo="http://epg.cdntv.online/img/846.png" group-title="Кинозалы", Аквариум HD
 #EXTGRP:Кинозалы
 http://u.vipl.one/high/wih4sryefm/846.m3u8
@@ -1468,9 +1438,6 @@ http://u.vipl.one/high/wih4sryefm/853.m3u8
 #EXTINF:0 tvg-id="854" tvg-logo="http://epg.cdntv.online/img/854.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Украина", 2+2 HD
 #EXTGRP:Украина
 http://u.vipl.one/high/wih4sryefm/854.m3u8
-#EXTINF:0 tvg-id="861" tvg-logo="http://epg.cdntv.online/img/861.png" group-title="Украина", Телевсесвит HD
-#EXTGRP:Украина
-http://u.vipl.one/high/wih4sryefm/861.m3u8
 #EXTINF:0 tvg-id="863" tvg-logo="http://epg.cdntv.online/img/863.png" group-title="Украина", Setanta Sports Ukraine HD
 #EXTGRP:Украина
 http://u.vipl.one/high/wih4sryefm/863.m3u8
@@ -1639,9 +1606,6 @@ http://u.vipl.one/high/wih4sryefm/967.m3u8
 #EXTINF:0 tvg-id="969" tvg-logo="http://epg.cdntv.online/img/969.png" group-title="Религиозные", Три Ангела HD
 #EXTGRP:Религиозные
 http://u.vipl.one/high/wih4sryefm/969.m3u8
-#EXTINF:0 tvg-id="972" tvg-logo="http://epg.cdntv.online/img/972.png" group-title="Украина", Суспільне Одеса
-#EXTGRP:Украина
-http://u.vipl.one/high/wih4sryefm/972.m3u8
 #EXTINF:0 tvg-id="978" tvg-logo="http://epg.cdntv.online/img/978.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Украина", ТЕТ HD
 #EXTGRP:Украина
 http://u.vipl.one/high/wih4sryefm/978.m3u8
@@ -2254,10 +2218,10 @@ http://u.vipl.one/high/wih4sryefm/1425.m3u8
 #EXTINF:0 tvg-id="1426" tvg-logo="http://epg.cdntv.online/img/1426.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Кинозалы", CineMan Premium
 #EXTGRP:Кинозалы
 http://u.vipl.one/high/wih4sryefm/1426.m3u8
-#EXTINF:0 tvg-id="1428" tvg-logo="http://epg.cdntv.online/img/1428.png" group-title="Турция", Akit TV
+#EXTINF:0 tvg-id="1428" tvg-logo="http://epg.cdntv.online/img/1428.png" group-title="Турция", A News
 #EXTGRP:Турция
 http://u.vipl.one/high/wih4sryefm/1428.m3u8
-#EXTINF:0 tvg-id="1432" tvg-logo="http://epg.cdntv.online/img/1432.png" group-title="Турция", Cekmeköy TV
+#EXTINF:0 tvg-id="1432" tvg-logo="http://epg.cdntv.online/img/1432.png" group-title="Турция", Kocaeli TV
 #EXTGRP:Турция
 http://u.vipl.one/high/wih4sryefm/1432.m3u8
 #EXTINF:0 tvg-id="1435" tvg-logo="http://epg.cdntv.online/img/1435.png" group-title="Турция", ETB Basque
@@ -2284,10 +2248,10 @@ http://u.vipl.one/high/wih4sryefm/1450.m3u8
 #EXTINF:0 tvg-id="1451" tvg-logo="http://epg.cdntv.online/img/1451.png" group-title="Турция", TRT Türk
 #EXTGRP:Турция
 http://u.vipl.one/high/wih4sryefm/1451.m3u8
-#EXTINF:0 tvg-id="1453" tvg-logo="http://epg.cdntv.online/img/1453.png" group-title="Турция", TV4
+#EXTINF:0 tvg-id="1453" tvg-logo="http://epg.cdntv.online/img/1453.png" group-title="Турция", TV42
 #EXTGRP:Турция
 http://u.vipl.one/high/wih4sryefm/1453.m3u8
-#EXTINF:0 tvg-id="1454" tvg-logo="http://epg.cdntv.online/img/1454.png" group-title="Турция", TVnet
+#EXTINF:0 tvg-id="1454" tvg-logo="http://epg.cdntv.online/img/1454.png" group-title="Турция", KRT
 #EXTGRP:Турция
 http://u.vipl.one/high/wih4sryefm/1454.m3u8
 #EXTINF:0 tvg-id="1457" tvg-logo="http://epg.cdntv.online/img/1457.png" group-title="Другие (тест)", BeritaSatu World [IDN]
@@ -2575,7 +2539,7 @@ http://u.vipl.one/high/wih4sryefm/1636.m3u8
 #EXTINF:0 tvg-id="1637" tvg-logo="http://epg.cdntv.online/img/1637.png" group-title="Турция", PowerTurk Taptaze
 #EXTGRP:Турция
 http://u.vipl.one/high/wih4sryefm/1637.m3u8
-#EXTINF:0 tvg-id="1638" tvg-logo="http://epg.cdntv.online/img/1638.png" group-title="Турция", kANAL Z
+#EXTINF:0 tvg-id="1638" tvg-logo="http://epg.cdntv.online/img/1638.png" group-title="Турция", Kanal 23
 #EXTGRP:Турция
 http://u.vipl.one/high/wih4sryefm/1638.m3u8
 #EXTINF:0 tvg-id="1639" tvg-logo="http://epg.cdntv.online/img/1639.png" group-title="Турция", Kanal 15
