@@ -895,9 +895,6 @@ http://u.vipl.one/high/ie36dbjx9k/470.m3u8
 #EXTINF:0 tvg-id="472" tvg-logo="http://epg.cdntv.online/img/472.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Развлекательные", КВН ТВ
 #EXTGRP:Развлекательные
 http://u.vipl.one/high/ie36dbjx9k/472.m3u8
-#EXTINF:0 tvg-id="473" tvg-logo="http://epg.cdntv.online/img/473.png" group-title="Развлекательные", Ключ
-#EXTGRP:Развлекательные
-http://u.vipl.one/high/ie36dbjx9k/473.m3u8
 #EXTINF:0 tvg-id="474" tvg-logo="http://epg.cdntv.online/img/474.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Развлекательные", Суббота!
 #EXTGRP:Развлекательные
 http://u.vipl.one/high/ie36dbjx9k/474.m3u8
@@ -1558,9 +1555,6 @@ http://u.vipl.one/high/ie36dbjx9k/933.m3u8
 #EXTINF:0 tvg-id="935" tvg-logo="http://epg.cdntv.online/img/935.png" group-title="Грузия", IMEDI HD
 #EXTGRP:Грузия
 http://u.vipl.one/high/ie36dbjx9k/935.m3u8
-#EXTINF:0 tvg-id="936" tvg-logo="http://epg.cdntv.online/img/936.png" group-title="Казахстан", 31 Канал
-#EXTGRP:Казахстан
-http://u.vipl.one/high/ie36dbjx9k/936.m3u8
 #EXTINF:0 tvg-id="937" tvg-logo="http://epg.cdntv.online/img/937.png" group-title="Казахстан", 7 канал
 #EXTGRP:Казахстан
 http://u.vipl.one/high/ie36dbjx9k/937.m3u8
@@ -2052,9 +2046,6 @@ http://u.vipl.one/high/ie36dbjx9k/1282.m3u8
 #EXTINF:0 tvg-id="1283" tvg-logo="http://epg.cdntv.online/img/1283.png" group-title="Турция", Can TV
 #EXTGRP:Турция
 http://u.vipl.one/high/ie36dbjx9k/1283.m3u8
-#EXTINF:0 tvg-id="1294" tvg-logo="http://epg.cdntv.online/img/1294.png" group-title="Развлекательные", RTVi
-#EXTGRP:Развлекательные
-http://u.vipl.one/high/ie36dbjx9k/1294.m3u8
 #EXTINF:0 tvg-id="1295" tvg-logo="http://epg.cdntv.online/img/1295.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Кинозалы", CineMan Ментовские войны
 #EXTGRP:Кинозалы
 http://u.vipl.one/high/ie36dbjx9k/1295.m3u8
@@ -2632,9 +2623,6 @@ http://u.vipl.one/high/ie36dbjx9k/1668.m3u8
 #EXTINF:0 tvg-id="1670" tvg-logo="http://epg.cdntv.online/img/1670.png" group-title="Кинозалы", Clarity4K HBO series
 #EXTGRP:Кинозалы
 http://u.vipl.one/high/ie36dbjx9k/1670.m3u8
-#EXTINF:0 tvg-id="1671" tvg-logo="http://epg.cdntv.online/img/1671.png" group-title="Развлекательные", Just TV
-#EXTGRP:Развлекательные
-http://u.vipl.one/high/ie36dbjx9k/1671.m3u8
 #EXTINF:0 tvg-id="1672" tvg-logo="http://epg.cdntv.online/img/1672.png" group-title="Региональные", 10 Канал (Мордовия)
 #EXTGRP:Региональные
 http://u.vipl.one/high/ie36dbjx9k/1672.m3u8
@@ -3234,7 +3222,7 @@ http://u.vipl.one/high/ie36dbjx9k/1919.m3u8
 http://u.vipl.one/high/ie36dbjx9k/1920.m3u8
 #EXTINF:0 tvg-id="1921" tvg-logo="http://epg.cdntv.online/img/1921.png" group-title="Армения", FastSports
 #EXTGRP:Армения
-http://u.vipl.one/high/ie36dbjx9k/1921.m3u8
+http://261213.mooo.com/high/ie36dbjx9k/1921.m3u8
 #EXTINF:0 tvg-id="1922" tvg-logo="http://epg.cdntv.online/img/1922.png" group-title="Армения", ABN
 #EXTGRP:Армения
 http://u.vipl.one/high/ie36dbjx9k/1922.m3u8
