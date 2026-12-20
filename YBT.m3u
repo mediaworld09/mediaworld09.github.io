@@ -1109,6 +1109,9 @@ http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/170/index.m3u8
 #EXTINF:0 tvg-rec="0",НТВ Следствие вели...
 #EXTGRP:Кино
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/172/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Holidays HD
+#EXTGRP:Кино
+http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/174/index.m3u8
 #EXTINF:0 tvg-rec="0",VF Вестерн
 #EXTGRP:Кино
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/31553/index.m3u8
@@ -5768,6 +5771,9 @@ http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/31557/index.m3u8
 #EXTINF:0 tvg-rec="7",Лапки Live HD
 #EXTGRP:Развлекательные
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/2028/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Новогодний камин 1 UHD
+#EXTGRP:Развлекательные
+http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/175/index.m3u8
 #EXTINF:0 tvg-rec="0",MyZen TV HD
 #EXTGRP:Развлекательные
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/20011/index.m3u8

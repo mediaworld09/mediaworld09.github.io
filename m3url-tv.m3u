@@ -359,6 +359,9 @@ http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/170/index.m3u8
 #EXTINF:0 tvg-rec="0",НТВ Следствие вели...
 #EXTGRP:кино
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/172/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Holidays HD
+#EXTGRP:кино
+http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/174/index.m3u8
 #EXTINF:0 tvg-rec="0",VF Вестерн
 #EXTGRP:кино
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/31553/index.m3u8
@@ -2927,6 +2930,9 @@ http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/32295/index.m3u8
 #EXTINF:0 tvg-rec="0",ТНТ UHD
 #EXTGRP:развлекательные
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/19238/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Новогодний камин 1 UHD
+#EXTGRP:развлекательные
+http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/175/index.m3u8
 #EXTINF:0 tvg-rec="3",Epic HD
 #EXTGRP:развлекательные
 http://kq820yfm.velstraso.top/iptv/R3A7B6MZZFDCUL/2054/index.m3u8
