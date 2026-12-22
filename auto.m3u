@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"  
-#EXTINF:-1,🚦❄️21.12.2026|16-10|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🚦❄️22.12.2026|06-25|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 
@@ -1529,92 +1529,6 @@ https://ext.cdn.nashnet.tv/228.0.2.165/index.m3u8
 #EXTINF:-1 group-title="Наш Нет 🇺🇦", Капучино TV
 #EXTVLCOPT:http-user-agent=UA
 http://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8
-
-
-#EXTINF:-1 group-title="Армения test🇦🇲",VIJU TV 1000 HD 
-http://91.205.196.7:8000/play/a02j
-#EXTINF:-1 group-title="Армения test🇦🇲",КИНОМИКС HD 
-http://91.205.196.7:8000/play/a02k
-#EXTINF:-1 group-title="Армения test🇦🇲",КИНОПРЕМЬЕРА HD 
-http://91.205.196.7:8000/play/a02m
-#EXTINF:-1 group-title="Армения test🇦🇲",МУЖСКОЕ КИНО HD
-http://91.205.196.7:8000/play/a02n
-#EXTINF:-1 group-title="Армения test🇦🇲",ЕВРОКИНО HD 
-http://91.205.196.7:8000/play/a02o
-#EXTINF:-1 group-title="Армения test🇦🇲",Kino
-http://91.205.196.7:8000/play/a00z
-#EXTINF:-1 group-title="Армения test🇦🇲",ТВ 3 
-http://91.205.196.7:8000/play/a02p
-#EXTINF:-1 group-title="Армения test🇦🇲",ИНДИЙСКОЕ КИНО 
-http://91.205.196.7:8000/play/a02q
-#EXTINF:-1 group-title="Армения test🇦🇲",ИНДИЯ 
-http://91.205.196.7:8000/play/a02r
-#EXTINF:-1 group-title="Армения test🇦🇲",Romance
-http://91.205.196.7:8000/play/a03j
-#EXTINF:-1 group-title="Армения test🇦🇲",Наше Новое кино
-http://91.205.196.7:8000/play/a03k
-#EXTINF:-1 group-title="Армения test🇦🇲",Ararat TV
-http://91.205.196.7:8000/play/a001
-#EXTINF:-1 group-title="Армения test🇦🇲",ITC
-http://91.205.196.7:8000/play/a002
-#EXTINF:-1 group-title="Армения test🇦🇲",Bari
-http://91.205.196.7:8000/play/a00y
-#EXTINF:-1 group-title="Армения test🇦🇲",Կինոման HD 
-http://91.205.196.7:8000/play/a02l
-#EXTINF:-1 group-title="Армения test🇦🇲",PREMIUM-1
-http://91.205.196.7:8000/play/a03n
-#EXTINF:-1 group-title="Армения test🇦🇲",PREMIUM-2
-http://91.205.196.7:8000/play/a03o
-#EXTINF:-1 group-title="Армения test🇦🇲",PREMIUM-3
-http://91.205.196.7:8000/play/a03p
-#EXTINF:-1 group-title="Армения test🇦🇲",PREMIUM-4
-http://91.205.196.7:8000/play/a03q
-#EXTINF:-1 group-title="Армения test🇦🇲",PREMIUM-5
-http://91.205.196.7:8000/play/a03r
-#EXTINF:-1 group-title="Армения test🇦🇲",PREMIUM-6
-http://91.205.196.7:8000/play/a03s
-#EXTINF:-1 group-title="Армения test🇦🇲",Լայֆ Հաք HD FILMZONE 
-http://91.205.196.7:8000/play/a021
-#EXTINF:-1 group-title="Армения test🇦🇲",DISCOVERY CHANEL HD
-http://91.205.196.7:8000/play/a023
-#EXTINF:-1 group-title="Армения test🇦🇲",NATIONAL GEOGRAPHIC 
-http://91.205.196.7:8000/play/a024
-#EXTINF:-1 group-title="Армения test🇦🇲",DELTA TRAVEL 
-http://91.205.196.7:8000/play/a025
-#EXTINF:-1 group-title="Армения test🇦🇲",АВТО ПЛЮС 
-http://91.205.196.7:8000/play/a026
-#EXTINF:-1 group-title="Армения test🇦🇲",TLC HD 
-http://91.205.196.7:8000/play/a027
-#EXTINF:-1 group-title="Армения test🇦🇲",Охотник и рыболов HD 
-http://91.205.196.7:8000/play/a028
-#EXTINF:-1 group-title="Армения test🇦🇲",ANIMAL PLANET HD 
-http://91.205.196.7:8000/play/a029
-#EXTINF:-1 group-title="Армения test🇦🇲",NAT.GEO.WILD HD 
-http://91.205.196.7:8000/play/a02a
-#EXTINF:-1 group-title="Армения test🇦🇲",КУХНЯ ТВ 
-http://91.205.196.7:8000/play/a02b
-#EXTINF:-1 group-title="Армения test🇦🇲", Թավա ՏՎ HD 
-http://91.205.196.7:8000/play/a02c
-#EXTINF:-1 group-title="Армения test🇦🇲",МАТЧ БОЕЦ 
-http://91.205.196.7:8000/play/a02s
-#EXTINF:-1 group-title="Армения test🇦🇲",FAST SPORT HD 
-http://91.205.196.7:8000/play/a02t
-#EXTINF:-1 group-title="Армения test🇦🇲",МАТЧ ПЛАНЕТА
-http://91.205.196.7:8000/play/a02u
-#EXTINF:-1 group-title="Армения test🇦🇲",EUROSPORT 1 HD 
-http://91.205.196.7:8000/play/a02v
-#EXTINF:-1 group-title="Армения test🇦🇲",EUROSPORT 2 HD 
-http://91.205.196.7:8000/play/a02w
-#EXTINF:-1 group-title="Армения test🇦🇲",Ֆիթնես ՏՎ HD
-http://91.205.196.7:8000/play/a02x
-#EXTINF:-1 group-title="Армения test🇦🇲",VIJU+SPORT
-http://91.205.196.7:8000/play/a02y
-#EXTINF:-1 group-title="Армения test🇦🇲",МАТЧ ФУТБОЛ 1 HD 
-http://91.205.196.7:8000/play/a02z
-#EXTINF:-1 group-title="Армения test🇦🇲",МАТЧ ФУТБОЛ 2 HD 
-http://91.205.196.7:8000/play/a030
-#EXTINF:-1 group-title="Армения test🇦🇲",MATCH PREMYER
-http://91.205.196.7:8000/play/a03l
 
 
 #EXTINF:-1 group-title="Tест-17-08",Kinoman
