@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"  
-#EXTINF:-1,🚦❄️22.12.2026|06-25|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🚦❄️24.12.2026|05-55|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 
@@ -4410,3 +4410,51 @@ http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/08936919/video.m3u8?token=bWFn
 http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/08936916/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
 #EXTINF:0 tvg-id="elb4285" catchup="flussonic" catchup-days="3" tvg-name="Karlson TV Сваты" group-title="Кинозалы-velestore-VPN" tvg-logo="http://img.velestore.su/img/logos/kinoInt/karloson_tv.jpg",Karlson TV Сваты
 http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/08936920/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:-1 group-title="TVPLUS LLC",Мужское кино
+https://str2.tvcom.uz/36/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Кинохит
+https://str2.tvcom.uz/62/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Киномикс
+https://str2.tvcom.uz/3/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Кинокомедия
+https://str2.tvcom.uz/92/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Киносвидание
+https://str5.tvcom.uz/72/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Наше Новое Кино
+https://str2.tvcom.uz/55/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Кинопремьера
+https://str5.tvcom.uz/22/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Киносемья
+https://str2.tvcom.uz/63/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Киносерия
+https://str2.tvcom.uz/93/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Родное кино
+https://str5.tvcom.uz/56/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Индийское кино
+https://str2.tvcom.uz/67/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Дом кино
+https://str5.tvcom.uz/61/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Кинопоказ
+https://str5.tvcom.uz/64/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Cinema
+https://str2.tvcom.uz/124/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Hollywood
+https://str2.tvcom.uz/133/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Star Cinema
+https://str2.tvcom.uz/228/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",TV1000 Action
+https://str5.tvcom.uz/108/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",TV1000
+https://str5.tvcom.uz/65/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",TV1000 Русское кино
+https://str5.tvcom.uz/66/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",VIP PREMIERE
+https://str5.tvcom.uz/173/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",VIP Serial
+https://str5.tvcom.uz/234/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",VIP Comedy
+https://str5.tvcom.uz/219/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Дорама
+https://str2.tvcom.uz/80/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Bollywood
+https://str5.tvcom.uz/185/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
