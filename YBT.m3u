@@ -5072,7 +5072,7 @@ http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/14033/index.m3u8
 #EXTINF:0 tvg-rec="0",National Geographic HD
 #EXTGRP:Познавательные
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/14001/index.m3u8
-#EXTINF:0 tvg-rec="0",National Geographic HD orig
+#EXTINF:0 tvg-rec="7",National Geographic HD orig
 #EXTGRP:Познавательные
 http://e4d6db0a.ottrast.com/iptv/XHP4F64V8MXFXTKTQ5VSM88K/14002/index.m3u8
 #EXTINF:0 tvg-rec="3",Наша Тема orig

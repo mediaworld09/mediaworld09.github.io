@@ -1333,6 +1333,9 @@ http://u.vipl.one/high/w246nh8c9b/718.m3u8
 #EXTINF:0 tvg-id="744" tvg-logo="http://epg.cdntv.online/img/744.png" group-title="Украина", ЕКО-ТВ
 #EXTGRP:Украина
 http://u.vipl.one/high/w246nh8c9b/744.m3u8
+#EXTINF:0 tvg-id="754" tvg-logo="http://epg.cdntv.online/img/754.png" group-title="Украина", Киев
+#EXTGRP:Украина
+http://u.vipl.one/high/w246nh8c9b/754.m3u8
 #EXTINF:0 tvg-id="755" tvg-logo="http://epg.cdntv.online/img/755.png" group-title="Украина", Рада
 #EXTGRP:Украина
 http://u.vipl.one/high/w246nh8c9b/755.m3u8
@@ -1393,6 +1396,9 @@ http://u.vipl.one/high/w246nh8c9b/853.m3u8
 #EXTINF:0 tvg-id="854" tvg-logo="http://epg.cdntv.online/img/854.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Украина", 2+2 HD
 #EXTGRP:Украина
 http://u.vipl.one/high/w246nh8c9b/854.m3u8
+#EXTINF:0 tvg-id="856" tvg-logo="http://epg.cdntv.online/img/856.png" group-title="Украина", К2
+#EXTGRP:Украина
+http://u.vipl.one/high/w246nh8c9b/856.m3u8
 #EXTINF:0 tvg-id="863" tvg-logo="http://epg.cdntv.online/img/863.png" group-title="Украина", Setanta Sports Ukraine HD
 #EXTGRP:Украина
 http://u.vipl.one/high/w246nh8c9b/863.m3u8
@@ -1866,9 +1872,6 @@ http://u.vipl.one/high/w246nh8c9b/1232.m3u8
 #EXTINF:0 tvg-id="1235" tvg-logo="http://epg.cdntv.online/img/1235.png" group-title="Узбекистан", O'zbekiston 24
 #EXTGRP:Узбекистан
 http://u.vipl.one/high/w246nh8c9b/1235.m3u8
-#EXTINF:0 tvg-id="1236" tvg-logo="http://epg.cdntv.online/img/1236.png" group-title="Узбекистан", Zo'rTV
-#EXTGRP:Узбекистан
-http://u.vipl.one/high/w246nh8c9b/1236.m3u8
 #EXTINF:0 tvg-id="1238" tvg-logo="http://epg.cdntv.online/img/1238.png" group-title="Узбекистан", MilliyTV
 #EXTGRP:Узбекистан
 http://u.vipl.one/high/w246nh8c9b/1238.m3u8
@@ -4054,3 +4057,9 @@ http://u.vipl.one/high/w246nh8c9b/2333.m3u8
 #EXTINF:0 tvg-id="2334" tvg-logo="http://epg.cdntv.online/img/2334.png" group-title="Музыкальные", EQVE Radio
 #EXTGRP:Музыкальные
 http://u.vipl.one/high/w246nh8c9b/2334.m3u8
+#EXTINF:0 tvg-id="2335" tvg-logo="http://epg.cdntv.online/img/2335.png" group-title="Украина", Cartoon Network CEE
+#EXTGRP:Украина
+http://u.vipl.one/high/w246nh8c9b/2335.m3u8
+#EXTINF:0 tvg-id="2336" tvg-logo="http://epg.cdntv.online/img/2336.png" group-title="Кинозалы", LIBERTY ТЮРЕК СЕРИАЛЫ FHD
+#EXTGRP:Кинозалы
+http://u.vipl.one/high/w246nh8c9b/2336.m3u8
