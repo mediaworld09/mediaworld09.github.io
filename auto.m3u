@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"  
-#EXTINF:-1,🚦❄️27.12.2026|14-45|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🚦❄️28.12.2026|14-00|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 
@@ -457,14 +457,6 @@ http://195.189.60.253/118/index.m3u8
 http://195.189.60.253/zakon_tv_hd/video.m3u8
 #EXTINF:-1 group-title="Україна 🇺🇦",МАСОН ТВ
 http://195.189.60.253/mason_tv_hd/video.m3u8
-#EXTINF:0  tvg-id="http://ottiptvfilmtvgroup.zapto.org:8568/epg.xml"  tvg-name="FILM TV HD" group-title="Україна 🇺🇦" tvg-logo="http://filmtvgroup.site/uploads/channel/FILMTVHD.png",FILM TV HD
-https://ottiptvfilmtvgroup.zapto.org:8080/kino_tv/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
-#EXTINF:0  tvg-id="http://ottiptvfilmtvgroup.zapto.org:8568/epg.xml"  tvg-name="FILM TV Кінозал" group-title="Україна 🇺🇦" tvg-logo="http://filmtvgroup.site/uploads/channel/K1.png",FILM TV Кінозал
-https://ottiptvfilmtvgroup.zapto.org:8080/FILMTVKinozal/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
-#EXTINF:0  tvg-id="http://ottiptvfilmtvgroup.zapto.org:8568/epg.xml"  tvg-name="Новосілки ТБ" group-title="Україна 🇺🇦" tvg-logo="http://filmtvgroup.site/uploads/channel/novosilkylogo2024best.png",Новосілки ТБ
-https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
-#EXTINF:-1 group-title="Україна 🇺🇦",Бровари Кіно TV
-https://live20.bozztv.com/giatv/giatv-88882com/88882com/chunks.m3u8
 #EXTINF:-1 group-title="Україна 🇺🇦",МИ+ УКРАЇНА HD
 https://api-tv.ipnet.ua/api/v1/manifest/2118742680.m3u8
 #EXTINF:-1 group-title="Україна 🇺🇦",5 Канал HD fas-tv*com
@@ -3324,3 +3316,143 @@ https://fr-01.smotret-televizor.sbs/live/LzSzxwSmUe-j0SN2.m3u8
 https://fr-01.smotret-televizor.sbs/live/Q4_YkTfCeHt6JZ3s.m3u8
 #EXTINF:-1 group-title="Antenna TV", Матч! Планета
 https://fr-01.smotret-televizor.sbs/live/s6r3h91ErGjI6qKh.m3u8
+
+
+#EXTINF:-1 group-title="SMAYL",TV1000 HD 
+http://91.205.196.18:8000/play/a02j
+#EXTINF:-1 group-title="SMAYL",КИНОМИКС HD 
+http://91.205.196.18:8000/play/a02k
+#EXTINF:-1 group-title="SMAYL",КИНОПРЕМЬЕРА HD 
+http://91.205.196.18:8000/play/a02m
+#EXTINF:-1 group-title="SMAYL",Наше Новое кино
+http://91.205.196.18:8000/play/a03k
+#EXTINF:-1 group-title="SMAYL",МУЖСКОЕ КИНО HD
+http://91.205.196.18:8000/play/a02n
+#EXTINF:-1 group-title="SMAYL",ИНДИЙСКОЕ КИНО 
+http://91.205.196.18:8000/play/a02q
+#EXTINF:-1 group-title="SMAYL",ИНДИЯ 
+http://91.205.196.18:8000/play/a02r
+#EXTINF:-1 group-title="SMAYL",ЕВРОКИНО HD 
+http://91.205.196.18:8000/play/a02o
+#EXTINF:-1 group-title="SMAYL",ТВ3
+http://91.205.196.18:8000/play/a02p
+#EXTINF:-1 group-title="SMAYL",СТС 
+http://91.205.196.18:8000/play/a019
+#EXTINF:-1 group-title="SMAYL",ПЯТНИЦА 
+http://91.205.196.18:8000/play/a01a
+#EXTINF:-1 group-title="SMAYL",ДОМАШНИЙ 
+http://91.205.196.18:8000/play/a01b
+#EXTINF:-1 group-title="SMAYL",ПЕРЕЦ 
+http://91.205.196.18:8000/play/a01d
+#EXTINF:-1 group-title="SMAYL",ЧЕ 
+http://91.205.196.18:8000/play/a01e
+#EXTINF:-1 group-title="SMAYL",Ю
+http://91.205.196.18:8000/play/a01f
+#EXTINF:-1 group-title="SMAYL",Домашний international
+http://91.205.196.18:8000/play/a037
+#EXTINF:-1 group-title="SMAYL",СТС International
+http://91.205.196.18:8000/play/a036
+#EXTINF:-1 group-title="SMAYL",СТС Kids International
+http://91.205.196.18:8000/play/a03a
+#EXTINF:-1 group-title="SMAYL",Top Music
+http://91.205.196.18:8000/play/a03d
+#EXTINF:-1 group-title="SMAYL",Top Film
+http://91.205.196.18:8000/play/a03e
+#EXTINF:-1 group-title="SMAYL",Top Mult
+http://91.205.196.18:8000/play/a03f
+#EXTINF:-1 group-title="SMAYL",СТС KIDS 
+http://91.205.196.18:8000/play/a01k
+#EXTINF:-1 group-title="SMAYL",КАРУСЕЛЬ 
+http://91.205.196.18:8000/play/a01o
+#EXTINF:-1 group-title="SMAYL",BABY TV 
+http://91.205.196.18:8000/play/a01p
+#EXTINF:-1 group-title="SMAYL",NICK JR 
+http://91.205.196.18:8000/play/a01q
+#EXTINF:-1 group-title="SMAYL", Discovery Channel
+http://91.205.196.18:8000/play/a023
+#EXTINF:-1 group-title="SMAYL",NATIONAL GEOGRAPHIC 
+http://91.205.196.18:8000/play/a024
+#EXTINF:-1 group-title="SMAYL",АВТО ПЛЮС 
+http://91.205.196.18:8000/play/a026
+#EXTINF:-1 group-title="SMAYL",TLC
+http://91.205.196.18:8000/play/a027
+#EXTINF:-1 group-title="SMAYL",Охотник и рыболов HD 
+http://91.205.196.18:8000/play/a028
+#EXTINF:-1 group-title="SMAYL",ANIMAL PLANET HD 
+http://91.205.196.18:8000/play/a029
+#EXTINF:-1 group-title="SMAYL",Nat Geo Wild HD
+http://91.205.196.18:8000/play/a02a
+#EXTINF:-1 group-title="SMAYL",КУХНЯ ТВ 
+http://91.205.196.18:8000/play/a02b
+#EXTINF:-1 group-title="SMAYL",FAST SPORT HD 
+http://91.205.196.18:8000/play/a02t
+#EXTINF:-1 group-title="SMAYL",МАТЧ! ПЛАНЕТА
+http://91.205.196.18:8000/play/a02u
+#EXTINF:-1 group-title="SMAYL",Матч Премьер
+http://91.205.196.18:8000/play/a03l
+#EXTINF:-1 group-title="SMAYL",МАТЧ! БОЕЦ 
+http://91.205.196.18:8000/play/a02s
+#EXTINF:-1 group-title="SMAYL",МАТЧ! ФУТБОЛ 1 HD 
+http://91.205.196.18:8000/play/a02z
+#EXTINF:-1 group-title="SMAYL",МАТЧ! ФУТБОЛ 2 HD 
+http://91.205.196.18:8000/play/a030
+#EXTINF:-1 group-title="SMAYL",EUROSPORT 1 HD 
+http://91.205.196.18:8000/play/a02v
+#EXTINF:-1 group-title="SMAYL",EUROSPORT 2 HD
+http://91.205.196.18:8000/play/a02w
+#EXTINF:-1 group-title="SMAYL",VIASAT SPORT
+http://91.205.196.18:8000/play/a02y
+
+
+#EXTINF:-1 group-title="ТЕСТ-28-12",КИНОХИТ
+http://193.30.239.250:16061/streams/media/kinohit_720x576/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-28-12",КОМЕДИЯ
+http://193.30.239.250:16061/streams/media/komediya_720x576/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-28-12",МУЖСКОЕ ТВ
+http://193.30.239.250:16061/streams/media/muzhskoe-kino_720x576/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-28-12",КИНОСЕМЬЯ
+http://193.30.239.250:16065/streams/media/kinosemya_720x576/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-28-12",КИНОСВИДАНИЕ
+http://193.30.239.250:16065/streams/media/kinosvidanie_720x576/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-28-12",Hollywood
+http://193.30.239.250:16065/streams/media/hollywood_720x576/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-28-12",viju-megahit
+http://193.30.239.250:16065/streams/media/viju-megahit_720x576/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-28-12",amedia-hit
+http://193.30.239.250:16061/streams/media/amedia-hit_720x576/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-28-12",amedia-premium
+http://193.30.239.250:16061/streams/media/amedia-premium_720x576/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-28-12",kineko
+http://193.30.239.250:16061/streams/media/kineko_720x576/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-28-12",kamedi
+http://193.30.239.250:16062/streams/media/kamedi_720x576/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-28-12",dom-kino-premium-hd
+http://193.30.239.250:16063/streams/media/dom-kino-premium-hd_1920x1080/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-28-12",bestseller
+http://193.30.239.250:16063/streams/media/russkiy-bestseller_720x576/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-28-12",detektiv
+http://193.30.239.250:16063/streams/media/russkiy-detektiv_720x576/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-28-12",star-cinema
+http://193.30.239.250:16063/streams/media/star-cinema_720x576/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-28-12",star-family
+http://193.30.239.250:16063/streams/media/star-family_720x576/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-28-12",dikiy
+http://193.30.239.250:16063/streams/media/dikiy_720x576/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-28-12",moya-planeta
+http://193.30.239.250:16063/streams/media/moya-planeta_720x576/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-28-12",o
+http://193.30.239.250:16064/streams/media/o_720x576/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-28-12",karusel
+http://193.30.239.250:16063/streams/media/karusel_720x576/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-28-12",boks-tv
+http://193.30.239.250:16062/streams/media/boks-tv_720x576/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-28-12",match-planeta
+http://193.30.239.250:16062/streams/media/match-planeta_720x576/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-28-12",match-premer
+http://193.30.239.250:16062/streams/media/match-premer_720x576/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-28-12",match-strana
+http://193.30.239.250:16060/streams/media/match-strana_720x576/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-28-12",khl
+http://193.30.239.250:16064/streams/media/khl_720x576/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-28-12",extreme
+http://193.30.239.250:16065/streams/media/extreme_720x576/index.m3u8
