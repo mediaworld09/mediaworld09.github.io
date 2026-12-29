@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"  
-#EXTINF:-1,🚦❄️28.12.2026|14-00|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🚦❄️29.12.2026|04-00|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 
@@ -3402,57 +3402,3 @@ http://91.205.196.18:8000/play/a02v
 http://91.205.196.18:8000/play/a02w
 #EXTINF:-1 group-title="SMAYL",VIASAT SPORT
 http://91.205.196.18:8000/play/a02y
-
-
-#EXTINF:-1 group-title="ТЕСТ-28-12",КИНОХИТ
-http://193.30.239.250:16061/streams/media/kinohit_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",КОМЕДИЯ
-http://193.30.239.250:16061/streams/media/komediya_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",МУЖСКОЕ ТВ
-http://193.30.239.250:16061/streams/media/muzhskoe-kino_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",КИНОСЕМЬЯ
-http://193.30.239.250:16065/streams/media/kinosemya_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",КИНОСВИДАНИЕ
-http://193.30.239.250:16065/streams/media/kinosvidanie_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",Hollywood
-http://193.30.239.250:16065/streams/media/hollywood_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",viju-megahit
-http://193.30.239.250:16065/streams/media/viju-megahit_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",amedia-hit
-http://193.30.239.250:16061/streams/media/amedia-hit_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",amedia-premium
-http://193.30.239.250:16061/streams/media/amedia-premium_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",kineko
-http://193.30.239.250:16061/streams/media/kineko_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",kamedi
-http://193.30.239.250:16062/streams/media/kamedi_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",dom-kino-premium-hd
-http://193.30.239.250:16063/streams/media/dom-kino-premium-hd_1920x1080/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",bestseller
-http://193.30.239.250:16063/streams/media/russkiy-bestseller_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",detektiv
-http://193.30.239.250:16063/streams/media/russkiy-detektiv_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",star-cinema
-http://193.30.239.250:16063/streams/media/star-cinema_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",star-family
-http://193.30.239.250:16063/streams/media/star-family_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",dikiy
-http://193.30.239.250:16063/streams/media/dikiy_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",moya-planeta
-http://193.30.239.250:16063/streams/media/moya-planeta_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",o
-http://193.30.239.250:16064/streams/media/o_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",karusel
-http://193.30.239.250:16063/streams/media/karusel_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",boks-tv
-http://193.30.239.250:16062/streams/media/boks-tv_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",match-planeta
-http://193.30.239.250:16062/streams/media/match-planeta_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",match-premer
-http://193.30.239.250:16062/streams/media/match-premer_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",match-strana
-http://193.30.239.250:16060/streams/media/match-strana_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",khl
-http://193.30.239.250:16064/streams/media/khl_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",extreme
-http://193.30.239.250:16065/streams/media/extreme_720x576/index.m3u8
