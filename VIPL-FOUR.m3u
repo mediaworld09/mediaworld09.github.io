@@ -593,7 +593,7 @@ http://u.vipl.one/high/vjizp2e6mb/295.m3u8
 #EXTINF:0 tvg-id="296" tvg-logo="http://epg.cdntv.online/img/296.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Познавательные", Animal Planet HD
 #EXTGRP:Познавательные
 http://u.vipl.one/high/vjizp2e6mb/296.m3u8
-#EXTINF:0 tvg-id="298" tvg-logo="http://epg.cdntv.online/img/298.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Познавательные", Da Vinci learning
+#EXTINF:0 tvg-id="298" tvg-logo="http://epg.cdntv.online/img/298.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Познавательные", Da Vinci
 #EXTGRP:Познавательные
 http://u.vipl.one/high/vjizp2e6mb/298.m3u8
 #EXTINF:0 tvg-id="299" tvg-logo="http://epg.cdntv.online/img/299.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Познавательные", Discovery
@@ -772,9 +772,6 @@ http://u.vipl.one/high/vjizp2e6mb/394.m3u8
 #EXTINF:0 tvg-id="395" tvg-logo="http://epg.cdntv.online/img/395.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Музыкальные", Clubbing TV
 #EXTGRP:Музыкальные
 http://u.vipl.one/high/vjizp2e6mb/395.m3u8
-#EXTINF:0 tvg-id="399" tvg-logo="http://epg.cdntv.online/img/399.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Музыкальные", Жара TV
-#EXTGRP:Музыкальные
-http://u.vipl.one/high/vjizp2e6mb/399.m3u8
 #EXTINF:0 tvg-id="401" tvg-logo="http://epg.cdntv.online/img/401.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Кино", A1 HD
 #EXTGRP:Кино
 http://u.vipl.one/high/vjizp2e6mb/401.m3u8
